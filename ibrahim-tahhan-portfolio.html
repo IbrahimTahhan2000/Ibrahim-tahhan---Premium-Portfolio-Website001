@@ -1,0 +1,1868 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إبراهيم طحان | Ibrahim Tahhan - Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Ibrahim Tahhan - Syrian Technical Trainer in Data Analytics, GRC, and AI Solutions Developer." />
+  <meta property="og:title" content="إبراهيم طحان | Ibrahim Tahhan - Digital Portfolio" />
+  <meta property="og:image" content="images/1743911729166.jpeg" />
+  <link rel="icon" href="images/1743911729166.jpeg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            forest: { primary: '#054239', mid: '#428177', deep: '#002623' },
+            wheat: { light: '#edebe0', gold: '#b9a779', dark: '#988561' },
+            umber: { red: '#6b1f2a', deep: '#4a151e' },
+            charcoal: { DEFAULT: '#161616', mid: '#3d3a3b' },
+          },
+          fontFamily: {
+            tajawal: ['Tajawal', 'sans-serif'],
+            cairo: ['Cairo', 'sans-serif'],
+            playfair: ['Playfair Display', 'serif'],
+            inter: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --forest-primary: #054239;
+      --forest-mid: #428177;
+      --forest-deep: #002623;
+      --wheat-light: #edebe0;
+      --wheat-gold: #b9a779;
+      --wheat-dark: #988561;
+      --umber-red: #6b1f2a;
+      --umber-deep: #4a151e;
+      --charcoal: #161616;
+      --charcoal-mid: #3d3a3b;
+      --white: #ffffff;
+    }
+
+    body {
+      background-color: var(--charcoal);
+      color: var(--wheat-light);
+      font-family: 'Tajawal', sans-serif;
+      overflow-x: hidden;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .light body {
+      background-color: var(--white);
+      color: var(--charcoal);
+    }
+
+    .glass-nav {
+      background: rgba(0, 38, 35, 0.7);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(185, 167, 121, 0.3);
+    }
+
+    .light .glass-nav {
+      background: rgba(237, 235, 224, 0.85);
+      border-bottom: 1px solid rgba(5, 66, 57, 0.2);
+    }
+
+    .glass-card {
+      background: rgba(22, 22, 22, 0.6);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(185, 167, 121, 0.2);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    }
+
+    .light .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(5, 66, 57, 0.2);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.05);
+    }
+
+    .text-gradient-gold {
+      background: linear-gradient(to right, var(--wheat-light), var(--wheat-gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .light .text-gradient-gold {
+      background: linear-gradient(to right, var(--forest-primary), var(--wheat-dark));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-gradient {
+      background: radial-gradient(circle at top left, var(--forest-deep), var(--forest-primary), var(--charcoal));
+    }
+
+    .light .hero-gradient {
+      background: radial-gradient(circle at top left, var(--wheat-light), var(--white), var(--wheat-light));
+    }
+
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: linear-gradient(to right, var(--wheat-gold), var(--wheat-dark));
+      width: 0%;
+      z-index: 1000;
+    }
+
+    .masonry {
+      column-count: 1;
+      column-gap: 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .masonry {
+        column-count: 2;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .masonry {
+        column-count: 3;
+      }
+    }
+
+    @media (min-width: 1280px) {
+      .masonry {
+        column-count: 4;
+      }
+    }
+
+    .masonry-item {
+      break-inside: avoid;
+      margin-bottom: 1rem;
+    }
+
+    .skill-bar-fill {
+      width: 0;
+      transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    #lightbox {
+      display: none;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    #lightbox.active {
+      display: flex;
+      opacity: 1;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-15px);
+      }
+
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .animate-float {
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: var(--wheat-gold);
+      border: 4px solid var(--forest-deep);
+      box-shadow: 0 0 10px var(--wheat-gold);
+    }
+
+    @media (max-width: 768px) {
+      .timeline-dot {
+        left: 0;
+        transform: translateX(-50%);
+      }
+    }
+
+    .project-card {
+      transition: all 0.4s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .cert-card {
+      transition: all 0.3s ease;
+    }
+
+    .cert-card:hover {
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+  <div id="scroll-progress"></div>
+
+  <!-- Navbar -->
+  <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <div class="flex items-center gap-4">
+          <img src="images/1743911729166.jpeg" alt="Logo"
+            class="w-12 h-12 rounded-full border-2 border-wheat-gold object-cover" />
+          <span class="text-xl font-bold font-tajawal text-wheat-light" data-ar="إبراهيم طحان"
+            data-en="Ibrahim Tahhan">إبراهيم طحان</span>
+        </div>
+        <div class="hidden lg:flex space-x-6 space-x-reverse items-center">
+          <a href="#about" class="hover:text-wheat-gold transition" data-ar="عني" data-en="About">عني</a>
+          <a href="#heritage" class="hover:text-wheat-gold transition" data-ar="الهوية" data-en="Heritage">الهوية</a>
+          <a href="#awards" class="hover:text-wheat-gold transition" data-ar="الإنجاز" data-en="Awards">الإنجاز</a>
+          <a href="#donation" class="hover:text-wheat-gold transition" data-ar="التبرع" data-en="Donation">التبرع</a>
+          <a href="#skills" class="hover:text-wheat-gold transition" data-ar="المهارات" data-en="Skills">المهارات</a>
+          <a href="#experience" class="hover:text-wheat-gold transition" data-ar="الخبرة"
+            data-en="Experience">الخبرة</a>
+          <a href="#projects" class="hover:text-wheat-gold transition" data-ar="المشاريع"
+            data-en="Projects">المشاريع</a>
+          <a href="#hackathons" class="hover:text-wheat-gold transition" data-ar="الهاكثونات"
+            data-en="Hackathons">الهاكثونات</a>
+          <a href="#certificates" class="hover:text-wheat-gold transition" data-ar="الشهادات"
+            data-en="Certificates">الشهادات</a>
+          <a href="#contact" class="hover:text-wheat-gold transition" data-ar="تواصل" data-en="Contact">تواصل</a>
+        </div>
+        <div class="flex items-center gap-4">
+          <button onclick="toggleLang()"
+            class="px-3 py-1 border border-wheat-gold rounded text-sm hover:bg-wheat-gold hover:text-charcoal transition"
+            id="lang-btn">EN</button>
+          <button onclick="toggleTheme()" class="text-wheat-gold hover:text-wheat-light transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center justify-center hero-gradient pt-20 overflow-hidden">
+    <div class="absolute inset-0 opacity-30 pointer-events-none">
+      <div class="absolute top-1/4 left-1/4 w-2 h-2 bg-wheat-gold rounded-full animate-float"></div>
+      <div class="absolute top-1/3 right-1/4 w-3 h-3 bg-forest-mid rounded-full animate-float"
+        style="animation-delay: 1s"></div>
+      <div class="absolute bottom-1/4 left-1/3 w-2 h-2 bg-wheat-light rounded-full animate-float"
+        style="animation-delay: 2s"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full grid lg:grid-cols-2 gap-12 items-center relative z-10">
+      <div class="order-2 lg:order-1 text-center lg:text-start" data-aos="fade-up">
+        <span
+          class="inline-block px-4 py-1 border border-wheat-gold rounded-full text-xs font-bold tracking-widest text-wheat-gold mb-6 uppercase"
+          data-ar="مدرب تقني • محلل بيانات • مهندس أنظمة ذكية"
+          data-en="Technical Trainer • Data Analyst • AI Systems Engineer">مدرب تقني • محلل بيانات • مهندس أنظمة
+          ذكية</span>
+        <h1 class="text-5xl lg:text-7xl font-black mb-4 text-gradient-gold" data-ar="إبراهيم طحان"
+          data-en="Ibrahim Tahhan">إبراهيم طحان</h1>
+        <h2 class="text-2xl lg:text-3xl font-playfair italic mb-6 text-wheat-dark" data-ar="Ibrahim Tahhan"
+          data-en="Data, GRC & AI Solutions">Ibrahim Tahhan</h2>
+        <p class="text-lg lg:text-xl text-gray-300 mb-4 max-w-lg mx-auto lg:mx-0 leading-relaxed"
+          data-ar="احتراف في تقديم دورات في مجال تحليل البيانات وإدارة الحوكمة والمخاطر والالتزام وبناء أنظمة ذكية."
+          data-en="Expertise in delivering courses in Data Analytics, Governance, Risk & Compliance Management, and building intelligent AI systems.">
+          احتراف في تقديم دورات في مجال تحليل البيانات وإدارة الحوكمة والمخاطر والالتزام وبناء أنظمة ذكية.</p>
+        <p class="text-base lg:text-lg text-wheat-gold mb-8 max-w-lg mx-auto lg:mx-0 italic"
+          data-ar="رؤيتي في الحياة: تحويل الأنظمة التقليدية إلى أنظمة ذكية"
+          data-en="My vision: Transforming traditional systems into intelligent systems">رؤيتي في الحياة: تحويل الأنظمة
+          التقليدية إلى أنظمة ذكية</p>
+        <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+          <a href="#contact"
+            class="px-8 py-3 bg-forest-primary text-wheat-light border border-wheat-gold rounded-lg hover:bg-wheat-gold hover:text-charcoal transition-all shadow-lg"
+            data-ar="تواصل معي" data-en="Contact Me">تواصل معي</a>
+          <a href="#projects"
+            class="px-8 py-3 bg-transparent text-wheat-gold border border-wheat-gold rounded-lg hover:bg-forest-deep transition-all"
+            data-ar="شاهد مشاريعي" data-en="View Projects">شاهد مشاريعي</a>
+        </div>
+      </div>
+      <div class="order-1 lg:order-2 flex justify-center relative" data-aos="zoom-in" data-aos-duration="1500">
+        <div class="absolute top-0 right-0 animate-float z-20 hidden md:block">
+          <img src="images/العلم السوري.jpeg" alt="Syria Flag"
+            class="w-16 h-10 shadow-lg border border-white/20 rounded object-cover" />
+        </div>
+        <div class="relative w-64 h-64 lg:w-96 lg:h-96">
+          <div class="absolute inset-0 rounded-full border-4 border-wheat-gold/30 animate-ping"
+            style="animation-duration: 3s"></div>
+          <img src="images/1743911729166.jpeg" alt="Ibrahim Tahhan" loading="lazy"
+            class="w-full h-full object-cover rounded-full border-4 border-wheat-gold shadow-[0_0_50px_rgba(185,167,121,0.4)]" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24 relative z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-4xl font-bold mb-12 text-center text-gradient-gold" data-ar="عنّي • About Me" data-en="About Me">
+        عنّي • About Me</h2>
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-left">
+          <p class="text-lg leading-loose text-gray-300 mb-4">
+            <span data-ar="أهلاً، أنا " data-en="Hi, I'm ">أهلاً، أنا </span>
+            <span class="font-bold text-wheat-gold" data-ar="إبراهيم طحان" data-en="Ibrahim Tahhan">إبراهيم طحان</span>
+            <span
+              data-ar="، مقدّم دورات تدريبية احترافية في مجال تحليل البيانات وإدارة الحوكمة والمخاطر والالتزام (GRC). حاصل على شهادة البكالوريوس في علوم الحاسب الآلي من الجامعة الإسلامية بالمدينة المنورة."
+              data-en=", a professional trainer in Data Analytics and Governance, Risk & Compliance (GRC). I hold a Bachelor's degree in Computer Science from the Islamic University of Madinah.">،
+              مقدّم دورات تدريبية احترافية في مجال تحليل البيانات وإدارة الحوكمة والمخاطر والالتزام (GRC). حاصل على
+              شهادة البكالوريوس في علوم الحاسب الآلي من الجامعة الإسلامية بالمدينة المنورة.</span>
+          </p>
+          <p class="text-lg leading-loose text-gray-300 mb-4"
+            data-ar="مبتكر لحلول الذكاء الاصطناعي في مجالات عديدة كالتعليم والصحة والمحاسبة. حصل مشروع تخرجي «إشارات النور» على المركز الثالث كأفضل مشروع تخرج بحثي في الذكاء الاصطناعي على مستوى الجامعة الإسلامية، وهو منصة لتعليم القرآن الكريم لذوي الاحتياجات الخاصة من فئة الصم باستخدام الرؤية الحاسوبية والذكاء الاصطناعي."
+            data-en="An AI solutions innovator across education, healthcare, and accounting. My graduation project 'Isharat Al-Nour' won 3rd Best AI Research Graduation Project at the Islamic University — a platform teaching Qur'an to the deaf community via computer vision and AI.">
+            مبتكر لحلول الذكاء الاصطناعي في مجالات عديدة كالتعليم والصحة والمحاسبة. حصل مشروع تخرجي «إشارات النور» على
+            المركز الثالث كأفضل مشروع تخرج بحثي في الذكاء الاصطناعي على مستوى الجامعة الإسلامية، وهو منصة لتعليم القرآن
+            الكريم لذوي الاحتياجات الخاصة من فئة الصم باستخدام الرؤية الحاسوبية والذكاء الاصطناعي.</p>
+          <p class="text-lg leading-loose text-gray-300 mb-4"
+            data-ar="حصل المشروع أيضاً على المركز الثالث في هاكثون خدمة القرآن الكريم بجامعة جدة من بين 72 فريقاً تنافست فيه جميع جامعات المملكة."
+            data-en="The project also won 3rd Place at the Qur'an Service Hackathon at the University of Jeddah, among 72 teams from all Saudi universities.">
+            حصل المشروع أيضاً على المركز الثالث في هاكثون خدمة القرآن الكريم بجامعة جدة من بين 72 فريقاً تنافست فيه جميع
+            جامعات المملكة.</p>
+          <p class="text-lg leading-loose text-wheat-gold font-bold border-r-4 border-wheat-gold pr-4"
+            data-ar="وفي عام 2023، أصبحت واهباً للحياة عبر تبرّعي بجزء من كبدي لوالدي 🤍"
+            data-en="In 2023, I became a giver of life by donating part of my liver to my father 🤍">وفي عام 2023، أصبحت
+            واهباً للحياة عبر تبرّعي بجزء من كبدي لوالدي 🤍</p>
+        </div>
+        <div data-aos="fade-right">
+          <img src="images/صورتي في المشاركة بمشروع محقق.jpg" alt="Ibrahim Tahhan Professional"
+            class="w-full rounded-2xl border-2 border-wheat-gold/50 shadow-[0_0_40px_rgba(185,167,121,0.2)]" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Syrian Heritage Banner -->
+  <section id="heritage" class="relative min-h-[80vh] flex items-center justify-center bg-forest-deep py-20">
+    <div class="absolute inset-0 opacity-20">
+      <img src="images/العلم السوري.jpeg" class="w-full h-full object-cover" alt="Syrian Flag Background" />
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-b from-forest-deep/90 via-forest-deep/60 to-forest-deep/90"></div>
+    <div class="relative z-10 text-center px-4 max-w-5xl" data-aos="zoom-in">
+      <div class="grid md:grid-cols-3 gap-8 items-center mb-10">
+        <img src="images/العلم السوري.jpeg" alt="Syria Flag"
+          class="w-full rounded-lg shadow-2xl border-2 border-wheat-gold/50" />
+        <div>
+          <h2 class="text-5xl md:text-7xl font-black text-gradient-gold mb-4" data-ar="هويتي السورية"
+            data-en="Syrian Heritage">هويتي السورية</h2>
+          <h3 class="text-xl md:text-3xl font-playfair italic text-wheat-light" data-ar="My Syrian Roots"
+            data-en="My Roots">My Syrian Roots</h3>
+        </div>
+        <img src="images/شعار الجمهورية.jpg" alt="Syrian Eagle"
+          class="w-full rounded-lg shadow-2xl border-2 border-wheat-gold/50" />
+      </div>
+      <p class="text-xl md:text-2xl text-white max-w-3xl mx-auto leading-relaxed drop-shadow-lg"
+        data-ar="أحمل جذوري السورية بفخر، وأمزجها مع رؤية حديثة لإنتاج أدوات تقنية معاصرة تعتمد على الذكاء الاصطناعي."
+        data-en="I carry my Syrian roots with pride, blending them with a modern vision to produce contemporary technological tools powered by AI.">
+        أحمل جذوري السورية بفخر، وأمزجها مع رؤية حديثة لإنتاج أدوات تقنية معاصرة تعتمد على الذكاء الاصطناعي.</p>
+      <div class="mt-8 max-w-md mx-auto">
+        <img src="images/غلاف وزارة الاتصالات.jpeg" alt="Syrian Arab Republic"
+          class="w-full rounded-lg shadow-xl border border-wheat-gold/30" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Major Achievement Section -->
+  <section id="awards" class="py-24 relative overflow-hidden bg-forest-deep">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-5xl md:text-6xl font-bold mb-4 text-gradient-gold"
+          data-ar="🏆 الإنجاز الأكبر • Major Achievement" data-en="🏆 Major Achievement">🏆 الإنجاز الأكبر • Major
+          Achievement</h2>
+        <h3 class="text-2xl md:text-3xl text-wheat-light mb-2"
+          data-ar="الفائز بالمركز الثالث — هاكثون خدمة القرآن الكريم"
+          data-en="3rd Place Winner — Qur'an Service Hackathon">الفائز بالمركز الثالث — هاكثون خدمة القرآن الكريم</h3>
+        <p class="text-lg text-gray-400" data-ar="جامعة جدة • 72 فريقاً • مشروع إشارات النور"
+          data-en="University of Jeddah • 72 Teams • Isharat Al-Nour Project">جامعة جدة • 72 فريقاً • مشروع إشارات النور
+        </p>
+      </div>
+
+      <div
+        class="glass-card rounded-3xl p-8 lg:p-12 border-2 border-wheat-gold shadow-[0_0_40px_rgba(185,167,121,0.2)] mb-12"
+        data-aos="fade-up">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 text-center border-b border-white/10 pb-12">
+          <div>
+            <div class="text-5xl font-black text-wheat-gold mb-2 counter" data-target="3">0</div>
+            <div class="text-xl" data-ar="المركز الثالث" data-en="3rd Place">المركز الثالث</div>
+          </div>
+          <div>
+            <div class="text-5xl font-black text-wheat-gold mb-2 counter" data-target="72">0</div>
+            <div class="text-xl" data-ar="فريقاً مشاركاً" data-en="Teams Participated">فريقاً مشاركاً</div>
+          </div>
+          <div>
+            <div class="text-5xl font-black text-wheat-gold mb-2 counter" data-target="6000">0</div>
+            <div class="text-xl" data-ar="ريال — قيمة الجائزة" data-en="SAR Prize">ريال — قيمة الجائزة</div>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 mb-12">
+          <div class="rounded-2xl overflow-hidden border border-wheat-gold/50 group relative cursor-pointer"
+            onclick="openLightbox('images/مشروع اشارات النور الفوز.jpeg')">
+            <img src="images/مشروع اشارات النور الفوز.jpeg" loading="lazy"
+              alt="Qur'an Hackathon Win - 3rd Place 6000 SAR"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+            <div class="absolute bottom-4 right-4 left-4 text-white">
+              <p class="font-bold text-lg">🥉 المركز الثالث — 6,000 ريال</p>
+            </div>
+          </div>
+          <div class="rounded-2xl overflow-hidden border border-wheat-gold/50 group relative cursor-pointer"
+            onclick="openLightbox('images/بوستر اشارات النور.jpeg')">
+            <img src="images/بوستر اشارات النور.jpeg" loading="lazy" alt="At Project Poster"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+            <div class="absolute bottom-4 right-4 left-4 text-white">
+              <p class="font-bold text-lg">📋 أمام بوستر المشروع</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-forest-primary/50 rounded-2xl p-8 border border-wheat-gold/30">
+          <h4 class="text-3xl font-bold text-wheat-gold mb-4 text-center" data-ar="مشروع إشارات النور | Isharat Al-Nour"
+            data-en="Isharat Al-Nour Project">مشروع إشارات النور | Isharat Al-Nour</h4>
+          <p class="text-lg mb-6 leading-loose"
+            data-ar="طوّرتُ منصة «أكاديمية القرآن للصم» لتمكين فئة الصم من تعلّم قراءة وتسميع القرآن الكريم بطريقة تفاعلية. تعتمد المنصة على رؤية حاسوبية للتعرّف على إشارات لغة الإشارة العربية وتحويلها إلى أحرف وكلمات مطابقة للآيات، مع تغذية راجعة فورية حول الدقة والإتقان."
+            data-en="I developed the 'Qur'an Academy for the Deaf' platform — enabling deaf learners to read and recite the Qur'an interactively. The platform uses computer vision to recognize Arabic Sign Language and converts signs into letters and words matching Qur'anic verses, with real-time accuracy feedback.">
+            طوّرتُ منصة «أكاديمية القرآن للصم» لتمكين فئة الصم من تعلّم قراءة وتسميع القرآن الكريم بطريقة تفاعلية. تعتمد
+            المنصة على رؤية حاسوبية للتعرّف على إشارات لغة الإشارة العربية وتحويلها إلى أحرف وكلمات مطابقة للآيات، مع
+            تغذية راجعة فورية حول الدقة والإتقان.</p>
+
+          <!-- Isharat Al-Nour Project Images -->
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
+            <img src="images/اشارات النور 1.jpeg"
+              class="rounded-lg cursor-pointer hover:scale-105 transition border border-wheat-gold/30"
+              onclick="openLightbox('images/اشارات النور 1.jpeg')" alt="Isharat Al-Nour Overview" />
+            <img src="images/اشارات النور2.jpeg"
+              class="rounded-lg cursor-pointer hover:scale-105 transition border border-wheat-gold/30"
+              onclick="openLightbox('images/اشارات النور2.jpeg')" alt="Problem & Technologies" />
+            <img src="images/اشارات النور 3.jpeg"
+              class="rounded-lg cursor-pointer hover:scale-105 transition border border-wheat-gold/30"
+              onclick="openLightbox('images/اشارات النور 3.jpeg')" alt="Project Results" />
+            <img src="images/صورة مشروع اشارات النور.jpeg"
+              class="rounded-lg cursor-pointer hover:scale-105 transition border border-wheat-gold/30"
+              onclick="openLightbox('images/صورة مشروع اشارات النور.jpeg')" alt="Full Project Poster" />
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6 text-start">
+            <div class="bg-black/30 p-6 rounded-xl border border-white/10">
+              <h5 class="text-xl font-bold text-wheat-light mb-3">🥉 <span data-ar="الإنجازات"
+                  data-en="Achievements">الإنجازات</span></h5>
+              <ul class="text-sm text-gray-300 space-y-2">
+                <li data-ar="• المركز الثالث — أفضل مشروع بحثي بالذكاء الاصطناعي (مشروع تخرج علوم الحاسب)"
+                  data-en="• 3rd Place — Best AI Research Graduation Project">• المركز الثالث — أفضل مشروع بحثي بالذكاء
+                  الاصطناعي (مشروع تخرج علوم الحاسب)</li>
+                <li data-ar="• المركز الثالث — هاكثون خدمة القرآن الكريم بجامعة جدة (72 فريقاً)"
+                  data-en="• 3rd Place — Qur'an Service Hackathon at U. of Jeddah (72 teams)">• المركز الثالث — هاكثون
+                  خدمة القرآن الكريم بجامعة جدة (72 فريقاً)</li>
+              </ul>
+            </div>
+            <div class="bg-black/30 p-6 rounded-xl border border-white/10">
+              <h5 class="text-xl font-bold text-wheat-light mb-3">💎 <span data-ar="القيمة المضافة"
+                  data-en="Added Value">القيمة المضافة</span></h5>
+              <p class="text-sm text-gray-300"
+                data-ar="يُسهّل تعلّم القرآن لفئة غير مخدومة تقنياً، مع تجربة موجّهة بالذكاء الاصطناعي. قابل للتوسّع لإضافة سور جديدة وأنماط تدريب مختلفة، ودعم متعدد الأجهزة (ويب/محمول)."
+                data-en="Facilitates Qur'an learning for an underserved community with AI-driven experience. Scalable to add new chapters and training modes, with multi-device support (web/mobile).">
+                يُسهّل تعلّم القرآن لفئة غير مخدومة تقنياً، مع تجربة موجّهة بالذكاء الاصطناعي. قابل للتوسّع لإضافة سور
+                جديدة وأنماط تدريب مختلفة، ودعم متعدد الأجهزة (ويب/محمول).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Liver Donation Story Section -->
+  <section id="donation" class="py-24 relative"
+    style="background: linear-gradient(135deg, rgba(107,31,42,0.15), rgba(5,66,57,0.3))">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <div class="text-7xl mb-4">🤍</div>
+        <h2 class="text-5xl md:text-6xl font-bold mb-4 text-gradient-gold" data-ar="واهب للحياة • Giver of Life"
+          data-en="Giver of Life">واهب للحياة • Giver of Life</h2>
+        <p class="text-lg text-gray-300" data-ar="٣ مايو ٢٠٢٣ • مستشفى الملك فهد التخصصي بالدمام"
+          data-en="May 3rd, 2023 • King Fahd Specialist Hospital, Dammam">٣ مايو ٢٠٢٣ • مستشفى الملك فهد التخصصي بالدمام
+        </p>
+      </div>
+
+      <div class="glass-card rounded-3xl overflow-hidden border-2 mb-12 relative" style="border-color: #6b1f2a;"
+        data-aos="fade-up">
+        <div class="grid lg:grid-cols-2 items-stretch">
+          <div class="cursor-pointer overflow-hidden" onclick="openLightbox('images/صورتي في المسشتفى قبل التبرع.jpg')">
+            <img src="images/صورتي في المسشتفى قبل التبرع.jpg" alt="Ibrahim in Hospital - Living Donor"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-8 lg:p-12 flex flex-col justify-center">
+            <h4 class="text-3xl font-bold text-wheat-gold mb-4" data-ar="قصتي الإنسانية" data-en="My Human Story">قصتي
+              الإنسانية</h4>
+            <p class="text-base leading-loose text-gray-200 mb-4"
+              data-ar="«في الثالث من مايو 2023، انضممتُ إلى أقل من 1,500 شخص حول العالم ممن تبرّعوا بجزء من كبدهم — قدّمته لوالدي، ليُطلق عليّ الفريق الطبي لقب المانح الحي.»"
+              data-en='"On May 3rd, 2023, I joined fewer than 1,500 people globally who donated part of their liver — I gave mine to my father, and the medical team gave me the title of Living Donor."'>
+              «في الثالث من مايو 2023، انضممتُ إلى أقل من 1,500 شخص حول العالم ممن تبرّعوا بجزء من كبدهم — قدّمته
+              لوالدي، ليُطلق عليّ الفريق الطبي لقب المانح الحي.»</p>
+            <p class="text-base leading-loose text-gray-300 italic"
+              data-ar="هذا الفعل يعكس القيم ذاتها التي تقود مسيرتي المهنية: المسؤولية، والصمود، والإيمان بأن التكنولوجيا — كالكرم — موجودة لإطالة الحياة الإنسانية وتحسينها."
+              data-en='"This act reflects the same values that drive my career: responsibility, resilience, and the belief that technology — like generosity — exists to extend and improve human life."'>
+              هذا الفعل يعكس القيم ذاتها التي تقود مسيرتي المهنية: المسؤولية، والصمود، والإيمان بأن التكنولوجيا — كالكرم
+              — موجودة لإطالة الحياة الإنسانية وتحسينها.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Liver CT Scans Before/After -->
+      <h3 class="text-3xl font-bold text-center text-wheat-gold mb-8" data-ar="📷 صور التبرع — الكبد قبل وبعد"
+        data-en="📷 Donation Photos — Liver Before & After">📷 صور التبرع — الكبد قبل وبعد</h3>
+      <div class="grid md:grid-cols-2 gap-8 mb-12" data-aos="fade-up">
+        <div class="glass-card rounded-2xl overflow-hidden border-2 border-umber-red/50 cursor-pointer"
+          onclick="openLightbox('images/صورة الكبد قبل التبرع.jpg')">
+          <img src="images/صورة الكبد قبل التبرع.jpg" alt="CT Scan of Liver Before Donation"
+            class="w-full hover:scale-105 transition duration-500" />
+          <div class="p-6 bg-forest-deep/60">
+            <h5 class="text-xl font-bold text-wheat-gold mb-2" data-ar="الكبد قبل التبرع"
+              data-en="Liver Before Donation">الكبد قبل التبرع</h5>
+            <p class="text-sm text-gray-300" data-ar="فحص الأشعة المقطعية للكبد قبل عملية التبرع"
+              data-en="CT scan of the liver before donation">فحص الأشعة المقطعية للكبد قبل عملية التبرع</p>
+          </div>
+        </div>
+        <div class="glass-card rounded-2xl overflow-hidden border-2 border-umber-red/50 cursor-pointer"
+          onclick="openLightbox('images/صورة الكبد بعد التبرع.jpg')">
+          <img src="images/صورة الكبد بعد التبرع.jpg" alt="CT Scan of Liver After Donation"
+            class="w-full hover:scale-105 transition duration-500" />
+          <div class="p-6 bg-forest-deep/60">
+            <h5 class="text-xl font-bold text-wheat-gold mb-2" data-ar="الكبد بعد التبرع"
+              data-en="Liver After Donation">الكبد بعد التبرع</h5>
+            <p class="text-sm text-gray-300" data-ar="فحص الأشعة المقطعية للكبد بعد عملية التبرع"
+              data-en="CT scan of the liver after donation">فحص الأشعة المقطعية للكبد بعد عملية التبرع</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bridge of Life inspiration -->
+      <div class="glass-card rounded-2xl p-8 border border-wheat-gold/30" data-aos="fade-up">
+        <h5 class="text-2xl font-bold text-wheat-gold mb-4 text-center" data-ar="من قصتي ألهمتُ مشروع جسر الحياة"
+          data-en="From My Story Came 'Bridge of Life'">من قصتي ألهمتُ مشروع جسر الحياة</h5>
+        <p class="text-base leading-loose text-gray-300 mb-6 text-center"
+          data-ar="ساعدتني هذه التجربة على المشاركة في هاكثون الابتكار الصحي وتأهّلت فكرتي من بين أكثر من 1,035 فريقاً. تمحورت الفكرة حول إنشاء بيئة ميتاڤيرس رقمية لمساعدة المتبرعين بالأعضاء على حضور جلسات التقييم الطبية والنفسية افتراضياً، وتوفير عناء السفر والرحلات الطويلة."
+          data-en="This experience inspired me to compete at the Healthcare Innovation Hackathon, where my idea qualified among 1,035+ teams. The concept: a metaverse platform helping organ donors attend medical and psychological assessment sessions virtually — eliminating travel burdens.">
+          ساعدتني هذه التجربة على المشاركة في هاكثون الابتكار الصحي وتأهّلت فكرتي من بين أكثر من 1,035 فريقاً. تمحورت
+          الفكرة حول إنشاء بيئة ميتاڤيرس رقمية لمساعدة المتبرعين بالأعضاء على حضور جلسات التقييم الطبية والنفسية
+          افتراضياً، وتوفير عناء السفر والرحلات الطويلة.</p>
+        <div class="flex flex-wrap gap-2 justify-center">
+          <span class="px-3 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded-full text-xs"
+            data-ar="مانح حي" data-en="Living Donor">مانح حي</span>
+          <span class="px-3 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded-full text-xs"
+            data-ar="ميتاڤيرس صحي" data-en="Healthcare Metaverse">ميتاڤيرس صحي</span>
+          <span class="px-3 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded-full text-xs"
+            data-ar="إلهام شخصي" data-en="Personal Inspiration">إلهام شخصي</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-24 bg-charcoal-mid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-4xl font-bold mb-4 text-center text-gradient-gold"
+        data-ar="المهارات والخبرات • Skills & Expertise" data-en="Skills & Expertise">المهارات والخبرات • Skills &
+        Expertise</h2>
+      <p class="text-center text-gray-400 mb-16" data-ar="أربع فئات تشكّل أساس عملي التقني"
+        data-en="Four categories that form my technical foundation">أربع فئات تشكّل أساس عملي التقني</p>
+
+      <div class="mb-12" data-aos="fade-up">
+        <h3 class="text-2xl font-bold mb-6 flex items-center gap-3" style="color: #428177">
+          <span class="text-3xl">📊</span>
+          <span data-ar="الفئة الأولى: البيانات والتحليلات" data-en="Category 1: Data & Analytics">الفئة الأولى:
+            البيانات والتحليلات</span>
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">📊</div><span class="text-sm font-bold">SQL Server</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">🐬</div><span class="text-sm font-bold">MySQL</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">📈</div><span class="text-sm font-bold" data-ar="Excel متقدم"
+              data-en="Advanced Excel">Excel متقدم</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">📉</div><span class="text-sm font-bold">Power BI</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">📊</div><span class="text-sm font-bold">Tableau</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">🐍</div><span class="text-sm font-bold">Python</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">🧮</div><span class="text-sm font-bold">Pandas</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">🔄</div><span class="text-sm font-bold" data-ar="خطوط البيانات"
+              data-en="Data Pipelines">خطوط البيانات</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mb-12" data-aos="fade-up">
+        <h3 class="text-2xl font-bold mb-6 flex items-center gap-3" style="color: #b9a779">
+          <span class="text-3xl">🛡️</span>
+          <span data-ar="الفئة الثانية: الأمن السيبراني وحوكمة المخاطر" data-en="Category 2: Cybersecurity & GRC">الفئة
+            الثانية: الأمن السيبراني وحوكمة المخاطر</span>
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">🛡️</div><span class="text-sm font-bold" data-ar="تحليل المخاطر"
+              data-en="Risk Analysis">تحليل المخاطر</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">📜</div><span class="text-sm font-bold">ISO 31000</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">🏛️</div><span class="text-sm font-bold" data-ar="أنظمة الحوكمة"
+              data-en="Governance Systems">أنظمة الحوكمة</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">🔐</div><span class="text-sm font-bold" data-ar="التدقيق السيبراني"
+              data-en="Cyber Auditing">التدقيق السيبراني</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">⚠️</div><span class="text-sm font-bold" data-ar="أنظمة الامتثال"
+              data-en="Compliance Systems">أنظمة الامتثال</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">🔍</div><span class="text-sm font-bold" data-ar="تحليل التهديدات"
+              data-en="Threat Analysis">تحليل التهديدات</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">📋</div><span class="text-sm font-bold">ISO 27001</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">🔒</div><span class="text-sm font-bold" data-ar="حماية الأصول"
+              data-en="Asset Protection">حماية الأصول</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mb-12" data-aos="fade-up">
+        <h3 class="text-2xl font-bold mb-6 flex items-center gap-3" style="color: #428177">
+          <span class="text-3xl">🤖</span>
+          <span data-ar="الفئة الثالثة: الذكاء الاصطناعي وهندسة الأنظمة"
+            data-en="Category 3: AI & Systems Engineering">الفئة الثالثة: الذكاء الاصطناعي وهندسة الأنظمة</span>
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">🤖</div><span class="text-sm font-bold" data-ar="تكامل الذكاء الاصطناعي"
+              data-en="AI Integration">تكامل الذكاء الاصطناعي</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">⚙️</div><span class="text-sm font-bold" data-ar="أنظمة الأتمتة"
+              data-en="Automation Systems">أنظمة الأتمتة</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">👁️</div><span class="text-sm font-bold" data-ar="معالجة OCR"
+              data-en="OCR Processing">معالجة OCR</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">🧠</div><span class="text-sm font-bold" data-ar="AI المحلي (Ollama/Gemma)"
+              data-en="Local AI (Ollama/Gemma)">AI المحلي (Ollama/Gemma)</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">🔗</div><span class="text-sm font-bold" data-ar="أنظمة API"
+              data-en="API Systems">أنظمة API</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-forest-mid/30 hover:border-forest-mid transition">
+            <div class="text-2xl mb-2">📦</div><span class="text-sm font-bold" data-ar="معمارية الأنظمة"
+              data-en="Systems Architecture">معمارية الأنظمة</span>
+          </div>
+        </div>
+      </div>
+
+      <div data-aos="fade-up">
+        <h3 class="text-2xl font-bold mb-6 flex items-center gap-3" style="color: #b9a779">
+          <span class="text-3xl">🎤</span>
+          <span data-ar="الفئة الرابعة: القيادة والتدريب" data-en="Category 4: Leadership & Training">الفئة الرابعة:
+            القيادة والتدريب</span>
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">🎤</div><span class="text-sm font-bold" data-ar="تقديم التدريب"
+              data-en="Training Delivery">تقديم التدريب</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">🧑‍🏫</div><span class="text-sm font-bold" data-ar="الخطابة العامة"
+              data-en="Public Speaking">الخطابة العامة</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">🚀</div><span class="text-sm font-bold" data-ar="قيادة المشاريع"
+              data-en="Project Leadership">قيادة المشاريع</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">🤝</div><span class="text-sm font-bold" data-ar="نقل المعرفة"
+              data-en="Knowledge Transfer">نقل المعرفة</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">👥</div><span class="text-sm font-bold" data-ar="قيادة الفريق"
+              data-en="Team Leadership">قيادة الفريق</span>
+          </div>
+          <div
+            class="glass-card p-4 rounded-xl text-center border border-wheat-gold/30 hover:border-wheat-gold transition">
+            <div class="text-2xl mb-2">📣</div><span class="text-sm font-bold" data-ar="التدريب المؤسسي"
+              data-en="Corporate Training">التدريب المؤسسي</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Timeline -->
+  <section id="experience" class="py-24 relative overflow-hidden bg-forest-deep">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center mb-4">
+        <span class="text-sm font-bold tracking-widest text-wheat-gold uppercase" data-ar="المسار المهني"
+          data-en="Career Trajectory">المسار المهني</span>
+      </div>
+      <h2 class="text-4xl font-bold mb-16 text-center text-gradient-gold"
+        data-ar="الخبرة المهنية • Professional Experience" data-en="Professional Experience">الخبرة المهنية •
+        Professional Experience</h2>
+
+      <div class="relative">
+        <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 bg-wheat-gold/30 h-full"></div>
+        <div class="md:hidden absolute left-0 transform -translate-x-1/2 w-1 bg-wheat-gold/30 h-full"></div>
+
+        <div class="mb-12 relative flex flex-col md:flex-row items-center md:justify-between w-full" data-aos="fade-up">
+          <div class="w-full md:w-5/12 order-2 md:order-1 flex justify-end">
+            <div
+              class="glass-card p-6 rounded-xl border-r-4 md:border-l-4 md:border-r-0 w-full shadow-lg relative ml-6 md:ml-0 md:mr-6"
+              style="border-color: #428177">
+              <div class="flex justify-between items-start mb-2">
+                <h3 class="text-2xl font-bold text-wheat-gold" data-ar="مدرب تقني — بيانات وحوكمة المخاطر"
+                  data-en="Technical Trainer — Data & GRC Lead">مدرب تقني — بيانات وحوكمة المخاطر</h3>
+                <span
+                  class="px-3 py-1 bg-green-500/20 border border-green-400 text-green-300 rounded-full text-xs animate-pulse"
+                  data-ar="حالياً" data-en="Current">حالياً</span>
+              </div>
+              <p class="text-sm text-wheat-light mb-1 font-bold" data-ar="ميزان بلس لخدمات التحول الرقمي القانوني"
+                data-en="Mezān Plus for Digital Legal Transformation">ميزان بلس لخدمات التحول الرقمي القانوني</p>
+              <p class="text-sm text-gray-400 mb-4" data-ar="نوفمبر ٢٠٢٥ – الحاضر | الرياض، السعودية"
+                data-en="Nov 2025 – Present | Riyadh, Saudi Arabia">نوفمبر ٢٠٢٥ – الحاضر | الرياض، السعودية</p>
+              <ul class="text-sm text-gray-300 space-y-1 mb-4">
+                <li data-ar="• تقديم برامج تدريب متقدمة في تحليل البيانات"
+                  data-en="• Delivering advanced data analytics training programs">• تقديم برامج تدريب متقدمة في تحليل
+                  البيانات</li>
+                <li data-ar="• قيادة وحدات تدريب حوكمة المخاطر والامتثال" data-en="• Leading GRC training modules">•
+                  قيادة وحدات تدريب حوكمة المخاطر والامتثال</li>
+                <li data-ar="• تصميم مناهج التحول الرقمي المؤسسي"
+                  data-en="• Designing corporate digital transformation curricula">• تصميم مناهج التحول الرقمي المؤسسي
+                </li>
+                <li data-ar="• تطوير أنظمة نقل المعرفة للعملاء"
+                  data-en="• Developing knowledge transfer systems for clients">• تطوير أنظمة نقل المعرفة للعملاء</li>
+              </ul>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">التدريب</span>
+                <span class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">SQL
+                  Server</span>
+                <span
+                  class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">Power
+                  BI</span>
+                <span
+                  class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">GRC</span>
+                <span
+                  class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">Python</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-dot top-8"></div>
+          <div class="w-full md:w-5/12 order-1 md:order-2"></div>
+        </div>
+
+        <div class="mb-12 relative flex flex-col md:flex-row items-center md:justify-between w-full" data-aos="fade-up">
+          <div class="w-full md:w-5/12 order-2 md:order-1"></div>
+          <div class="timeline-dot top-8"></div>
+          <div class="w-full md:w-5/12 order-1 md:order-2 flex justify-start">
+            <div class="glass-card p-6 rounded-xl border-l-4 w-full shadow-lg relative ml-6 md:ml-6"
+              style="border-color: #b9a779">
+              <h3 class="text-2xl font-bold text-wheat-gold mb-2" data-ar="مطور حوكمة مخاطر سيبرانية"
+                data-en="Cybersecurity GRC Developer">مطور حوكمة مخاطر سيبرانية</h3>
+              <p class="text-sm text-wheat-light mb-1 font-bold">CyberXI</p>
+              <p class="text-sm text-gray-400 mb-4" data-ar="يونيو – سبتمبر ٢٠٢٥ | تدريب بدوام كامل، الرياض"
+                data-en="June – Sept 2025 | Full-time Internship, Riyadh">يونيو – سبتمبر ٢٠٢٥ | تدريب بدوام كامل، الرياض
+              </p>
+              <ul class="text-sm text-gray-300 space-y-1 mb-4">
+                <li data-ar="• تطوير أدوات أتمتة مخاطر مدعومة بالذكاء الاصطناعي"
+                  data-en="• Developed AI-powered risk automation tools">• تطوير أدوات أتمتة مخاطر مدعومة بالذكاء
+                  الاصطناعي</li>
+                <li data-ar="• بناء محلل مخاطر CyberXI للمؤسسات المالية"
+                  data-en="• Built CyberXI Risk Analyzer for financial institutions">• بناء محلل مخاطر CyberXI للمؤسسات
+                  المالية</li>
+                <li data-ar="• تصميم أنظمة تصنيف مخاطر وفق ISO 27001/31000"
+                  data-en="• Designed risk classification systems per ISO 27001/31000">• تصميم أنظمة تصنيف مخاطر وفق ISO
+                  27001/31000</li>
+              </ul>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">AI
+                  للمخاطر</span>
+                <span class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">ISO
+                  27001</span>
+                <span
+                  class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mb-12 relative flex flex-col md:flex-row items-center md:justify-between w-full" data-aos="fade-up">
+          <div class="w-full md:w-5/12 order-2 md:order-1 flex justify-end">
+            <div
+              class="glass-card p-6 rounded-xl border-r-4 md:border-l-4 md:border-r-0 w-full shadow-lg relative ml-6 md:ml-0 md:mr-6"
+              style="border-color: #988561">
+              <h3 class="text-2xl font-bold text-wheat-gold mb-2" data-ar="متدرب تطوير Full Stack"
+                data-en="Full Stack Development Trainee">متدرب تطوير Full Stack</h3>
+              <p class="text-sm text-wheat-light mb-1 font-bold">Aga Space for Information Technology</p>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span
+                  class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">Java</span>
+                <span
+                  class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">OOP</span>
+                <span class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">SQL
+                  Server</span>
+                <span
+                  class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">React.js</span>
+                <span
+                  class="px-2 py-1 bg-wheat-gold/10 border border-wheat-gold/30 text-wheat-gold rounded text-xs">Angular</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-dot top-8"></div>
+          <div class="w-full md:w-5/12 order-1 md:order-2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strategic Projects Portfolio -->
+  <section id="projects" class="py-24 bg-charcoal-mid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-4">
+        <span class="text-sm font-bold tracking-widest text-wheat-gold uppercase" data-ar="محفظة الابتكار"
+          data-en="Innovation Portfolio">محفظة الابتكار</span>
+      </div>
+      <h2 class="text-4xl font-bold mb-16 text-center text-gradient-gold"
+        data-ar="المشاريع الاستراتيجية • Strategic Projects" data-en="Strategic Projects">المشاريع الاستراتيجية •
+        Strategic Projects</h2>
+
+      <!-- Project 1: CyberXI Risk Analyzer (Flagship) -->
+      <div
+        class="project-card glass-card rounded-3xl overflow-hidden border-2 border-wheat-gold mb-10 shadow-[0_0_40px_rgba(185,167,121,0.15)]"
+        data-aos="fade-up">
+        <div class="grid lg:grid-cols-2">
+          <div class="cursor-pointer overflow-hidden bg-forest-deep"
+            onclick="openLightbox('images/CyberXI Risk Analyzer1.jpeg')">
+            <img src="images/CyberXI Risk Analyzer1.jpeg" alt="CyberXI Risk Analyzer"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-8">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold" style="background:#b9a779;color:#002623">⭐ المشروع
+                الرائد</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">🏢 مؤسسي</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-red-500/20 text-red-300">🔴 أمن سيبراني</span>
+            </div>
+            <h3 class="text-3xl font-bold text-wheat-gold mb-2">CyberXI Risk Analyzer</h3>
+            <p class="text-sm text-gray-400 mb-4" data-ar="يونيو ٢٠٢٥ – سبتمبر ٢٠٢٥" data-en="June 2025 – Sept 2025">
+              يونيو ٢٠٢٥ – سبتمبر ٢٠٢٥</p>
+            <p class="text-base leading-relaxed text-gray-200 mb-4"
+              data-ar="تطبيق ويب ذكي يدعم المؤسسات المالية في تحليل وإدارة المخاطر السيبرانية بالذكاء الاصطناعي. يعتمد على نموذج محلي (Gemma via Ollama) لضمان الأمان، ويستخرج سيناريوهات الخطر من النصوص غير المهيكلة، ثم يصنّفها وفق ISO 31000."
+              data-en="An intelligent web application supporting financial institutions in cybersecurity risk analysis using AI. Built on a local Gemma/Ollama model for security, extracts risk scenarios from unstructured text, and classifies per ISO 31000.">
+              تطبيق ويب ذكي يدعم المؤسسات المالية في تحليل وإدارة المخاطر السيبرانية بالذكاء الاصطناعي. يعتمد على نموذج
+              محلي (Gemma via Ollama) لضمان الأمان، ويستخرج سيناريوهات الخطر من النصوص غير المهيكلة، ثم يصنّفها وفق ISO
+              31000.</p>
+            <ul class="text-sm text-gray-300 space-y-1 mb-6">
+              <li>🧠 <span data-ar="خبير AI مدمج لتحليل عميق للمخاطر"
+                  data-en="Embedded AI expert for deep risk analysis">خبير AI مدمج لتحليل عميق للمخاطر</span></li>
+              <li>📁 <span data-ar="دعم OCR متعدد الطبقات (PDF/جداول)"
+                  data-en="Multi-layer OCR support (PDF/tables)">دعم OCR متعدد الطبقات (PDF/جداول)</span></li>
+              <li>📊 <span data-ar="لوحات تحكم تفاعلية وتقارير PDF/CSV"
+                  data-en="Interactive dashboards & PDF/CSV reports">لوحات تحكم تفاعلية وتقارير PDF/CSV</span></li>
+              <li>💬 <span data-ar="نظام محادثة ديناميكي لتوليد سيناريوهات"
+                  data-en="Dynamic chat system for scenario generation">نظام محادثة ديناميكي لتوليد سيناريوهات</span>
+              </li>
+            </ul>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Python</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Ollama/Gemma</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">ISO 31000</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">OCR</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">HTML5/CSS</span>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://www.linkedin.com/in/ibrahimtahhn2000/overlay/Project/271271266/treasury/?profileId=ACoAAFll538BlH2rnryD1CLtnjt3syev8XA2Lf0"
+                target="_blank" rel="noopener"
+                class="inline-flex items-center gap-2 px-5 py-2 bg-[#0a66c2] text-white rounded-lg font-bold hover:scale-105 transition">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.852 3.37-1.852 3.601 0 4.267 2.37 4.267 5.455v6.288zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+                <span data-ar="عرض المشروع على LinkedIn" data-en="View on LinkedIn">عرض المشروع على LinkedIn</span>
+              </a>
+              <a href="https://www.linkedin.com/feed/update/urn:li:activity:7353376452169408513/" target="_blank"
+                rel="noopener"
+                class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+                <span data-ar="منشور المشروع" data-en="Project Post">منشور المشروع</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- CyberXI Gallery -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4 bg-forest-deep/30">
+          <img src="images/CyberXI Risk Analyzer2.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/CyberXI Risk Analyzer2.jpeg')" alt="Problem" />
+          <img src="images/CyberXI Risk Analyzer3.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/CyberXI Risk Analyzer3.jpeg')" alt="Solution" />
+          <img src="images/CyberXI Risk Analyzer4.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/CyberXI Risk Analyzer4.jpeg')" alt="Analysis" />
+          <img src="images/CyberXI Risk Analyzer5.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/CyberXI Risk Analyzer5.jpeg')" alt="Prototype" />
+          <img src="images/CyberXI Risk Analyzer6.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/CyberXI Risk Analyzer6.jpeg')" alt="Tech" />
+          <img src="images/CyberXI Risk Analyzer7.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/CyberXI Risk Analyzer7.jpeg')" alt="Business Model" />
+          <img src="images/CyberXI Risk Analyzer8.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/CyberXI Risk Analyzer8.jpeg')" alt="Stats" />
+        </div>
+      </div>
+
+      <!-- Project 2: Isharat Al-Nour -->
+      <div class="project-card glass-card rounded-3xl overflow-hidden border-2 mb-10" style="border-color:#cd7f32"
+        data-aos="fade-up">
+        <div class="grid lg:grid-cols-2">
+          <div class="cursor-pointer overflow-hidden bg-forest-deep"
+            onclick="openLightbox('images/اشارات النور 1.jpeg')">
+            <img src="images/اشارات النور 1.jpeg" alt="Isharat Al-Nour"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-8">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold" style="background:#cd7f32;color:#fff">🥉 المركز
+                الثالث — هاكثون القرآن جدة</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">EdTech</span>
+            </div>
+            <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="إشارات النور" data-en="Isharat Al-Nour">إشارات
+              النور</h3>
+            <p class="text-sm text-gray-400 mb-4" data-ar="نوفمبر ٢٠٢٤ – مايو ٢٠٢٥" data-en="Nov 2024 – May 2025">نوفمبر
+              ٢٠٢٤ – مايو ٢٠٢٥</p>
+            <p class="text-base leading-relaxed text-gray-200 mb-4"
+              data-ar="منصة «أكاديمية القرآن للصم» لتمكين فئة الصم من تعلّم القرآن الكريم تفاعلياً. تعتمد على رؤية حاسوبية للتعرّف على إشارات لغة الإشارة العربية وتحويلها لأحرف وكلمات مطابقة للآيات، مع تغذية راجعة فورية."
+              data-en="The 'Qur'an Academy for the Deaf' platform — empowering the deaf community to interactively learn the Qur'an. Uses computer vision to recognize Arabic Sign Language and convert it to letters/words matching verses, with real-time feedback.">
+              منصة «أكاديمية القرآن للصم» لتمكين فئة الصم من تعلّم القرآن الكريم تفاعلياً. تعتمد على رؤية حاسوبية
+              للتعرّف على إشارات لغة الإشارة العربية وتحويلها لأحرف وكلمات مطابقة للآيات، مع تغذية راجعة فورية.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">YOLO</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">OpenCV</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">MobileNet</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Django</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">MySQL</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Computer Vision</span>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://www.linkedin.com/in/ibrahimtahhn2000/overlay/Project/1186762002/treasury/?profileId=ACoAAFll538BlH2rnryD1CLtnjt3syev8XA2Lf0"
+                target="_blank" rel="noopener"
+                class="inline-flex items-center gap-2 px-5 py-2 bg-[#0a66c2] text-white rounded-lg font-bold hover:scale-105 transition">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.852 3.37-1.852 3.601 0 4.267 2.37 4.267 5.455v6.288zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+                <span data-ar="عرض المشروع على LinkedIn" data-en="View on LinkedIn">عرض المشروع على LinkedIn</span>
+              </a>
+              <a href="https://drive.google.com/file/d/1sI24zzLGC5yKh2idabxQQPu4XiRHWtSw/view" target="_blank"
+                rel="noopener"
+                class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+                🎬 <span data-ar="فيديو المشروع" data-en="Project Video">فيديو المشروع</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4 bg-forest-deep/30">
+          <img src="images/اشارات النور2.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/اشارات النور2.jpeg')" alt="Goals" />
+          <img src="images/اشارات النور 3.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/اشارات النور 3.jpeg')" alt="Tech" />
+          <img src="images/صورة مشروع اشارات النور.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/صورة مشروع اشارات النور.jpeg')" alt="Results" />
+          <img src="images/بوستر اشارات النور.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/بوستر اشارات النور.jpeg')" alt="Team" />
+        </div>
+      </div>
+
+      <!-- Project 3: Kaleem Platform -->
+      <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-forest-mid mb-10"
+        data-aos="fade-up">
+        <div class="grid lg:grid-cols-2">
+          <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('images/مشروع كليم.jpeg')">
+            <img src="images/مشروع كليم.jpeg" alt="Kaleem Platform"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-8">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">🏥 صحة</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">♿
+                Accessibility</span>
+            </div>
+            <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="منصة كليم • Kaleem Platform"
+              data-en="Kaleem Platform">منصة كليم • Kaleem Platform</h3>
+            <p class="text-sm text-gray-400 mb-4" data-ar="نوفمبر ٢٠٢٤ – يناير ٢٠٢٥ | هاكثون الابتكار الصحي الخامس"
+              data-en="Nov 2024 – Jan 2025 | 5th Healthcare Innovation Hackathon">نوفمبر ٢٠٢٤ – يناير ٢٠٢٥ | هاكثون
+              الابتكار الصحي الخامس</p>
+            <p class="text-base leading-relaxed text-gray-200 mb-4"
+              data-ar="مساعد افتراضي بالذكاء الاصطناعي يدعم فئة الصم والبكم للتواصل مع الطاقم الطبي في حالات الطوارئ — تواصل فوري، تشخيص أسرع، وخصوصية عالية."
+              data-en="A virtual AI assistant supporting the deaf-mute community in communicating with medical staff in emergencies — instant communication, faster diagnosis, and high privacy.">
+              مساعد افتراضي بالذكاء الاصطناعي يدعم فئة الصم والبكم للتواصل مع الطاقم الطبي في حالات الطوارئ — تواصل
+              فوري، تشخيص أسرع، وخصوصية عالية.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">UI/UX Design</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Figma</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Adobe XD</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Python</span>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://drive.google.com/file/d/1mbh10uE0EFeAodhyDZqUvcXFID3FtuMa/view" target="_blank"
+                rel="noopener"
+                class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+                🎬 <span data-ar="فيديو المشروع 1" data-en="Project Video 1">فيديو المشروع 1</span>
+              </a>
+              <a href="https://drive.google.com/file/d/1X8s4Gkr0C-aIC8mf-U-yjzDCeG9KN0xK/view" target="_blank"
+                rel="noopener"
+                class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+                🎬 <span data-ar="فيديو المشروع 2" data-en="Project Video 2">فيديو المشروع 2</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4 bg-forest-deep/30">
+          <img src="images/كليم 1.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/كليم 1.jpeg')" alt="Problem" />
+          <img src="images/كليم 2.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/كليم 2.jpeg')" alt="Solution" />
+          <img src="images/كليم 3.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/كليم 3.jpeg')" alt="Business Model" />
+          <img src="images/كليم 4.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/كليم 4.jpeg')" alt="Prototype 1" />
+          <img src="images/كليم 5.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/كليم 5.jpeg')" alt="Prototype 2" />
+        </div>
+      </div>
+
+      <!-- Project 4: Ma'idat Al-Sho'oub -->
+      <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-wheat-gold/50 mb-10"
+        data-aos="fade-up">
+        <div class="grid lg:grid-cols-2">
+          <div class="cursor-pointer overflow-hidden bg-forest-deep"
+            onclick="openLightbox('images/مائدة الشعوب 1.jpeg')">
+            <img src="images/مائدة الشعوب 1.jpeg" alt="Maidat Al-Shooub"
+              class="w-full h-full object-contain bg-white hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-8">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-purple-500/20 text-purple-300">🍽️ Food
+                Tech</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">AI Chatbot</span>
+            </div>
+            <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="مائدة الشعوب • Ma'idat Al-Sho'oub"
+              data-en="Ma'idat Al-Sho'oub">مائدة الشعوب • Ma'idat Al-Sho'oub</h3>
+            <p class="text-sm text-gray-400 mb-4" data-ar="أغسطس ٢٠٢٤ – ديسمبر ٢٠٢٤" data-en="Aug 2024 – Dec 2024">أغسطس
+              ٢٠٢٤ – ديسمبر ٢٠٢٤</p>
+            <p class="text-base leading-relaxed text-gray-200 mb-4"
+              data-ar="أول مطعم سحابي في السعودية يضم جميع المطابخ العالمية، مع دمج Chatbot AI لتعليم الطبخ وحساب الكميات. تجربة تعليمية تفاعلية للطلاب الدوليين والسياح."
+              data-en="The first cloud restaurant in Saudi Arabia featuring all global cuisines, with embedded AI Chatbot for cooking tutorials and quantity calculation. Interactive learning experience for international students and tourists.">
+              أول مطعم سحابي في السعودية يضم جميع المطابخ العالمية، مع دمج Chatbot AI لتعليم الطبخ وحساب الكميات. تجربة
+              تعليمية تفاعلية للطلاب الدوليين والسياح.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Flutter</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Firebase</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Django</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Chatbot AI</span>
+            </div>
+            <a href="https://www.linkedin.com/in/ibrahimtahhn2000/overlay/Project/120053295/treasury/?profileId=ACoAAFll538BlH2rnryD1CLtnjt3syev8XA2Lf0"
+              target="_blank" rel="noopener"
+              class="inline-flex items-center gap-2 px-5 py-2 bg-[#0a66c2] text-white rounded-lg font-bold hover:scale-105 transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.852 3.37-1.852 3.601 0 4.267 2.37 4.267 5.455v6.288zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z" />
+              </svg>
+              <span data-ar="عرض المشروع على LinkedIn" data-en="View on LinkedIn">عرض المشروع على LinkedIn</span>
+            </a>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4 bg-forest-deep/30">
+          <img src="images/مائدة الشعوب 2.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/مائدة الشعوب 2.jpeg')" alt="Problem & Solution" />
+          <img src="images/مائدة الشعوب 3.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/مائدة الشعوب 3.jpeg')" alt="Target Audience" />
+          <img src="images/مائدة الشعوب 4.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/مائدة الشعوب 4.jpeg')" alt="Business Model" />
+          <img src="images/مائدة الشعوب 5.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/مائدة الشعوب 5.jpeg')" alt="Screens" />
+        </div>
+      </div>
+
+      <!-- Project 5: Muhaqiq -->
+      <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-wheat-gold/50 mb-10"
+        data-aos="fade-up">
+        <div class="grid lg:grid-cols-2">
+          <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('images/محقق.jpeg')">
+            <img src="images/محقق.jpeg" alt="Muhaqiq"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-8">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold" style="background:#cd7f32;color:#fff">🏅 المركز
+                الرابع — 172 فريقاً</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-green-500/20 text-green-300">💰 FinTech</span>
+            </div>
+            <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="محقق • Muhaqiq" data-en="Muhaqiq">محقق •
+              Muhaqiq</h3>
+            <p class="text-sm text-gray-400 mb-4" data-ar="يونيو ٢٠٢٤ – أكتوبر ٢٠٢٤ | هاكثون الحلول المحاسبية الثاني"
+              data-en="June – Oct 2024 | 2nd Accounting Solutions Hackathon">يونيو ٢٠٢٤ – أكتوبر ٢٠٢٤ | هاكثون الحلول
+              المحاسبية الثاني</p>
+            <p class="text-base leading-relaxed text-gray-200 mb-4"
+              data-ar="منصة ذكية لأتمتة الإقرارات الضريبية. يقرأ النظام الفواتير، كشوف الحسابات، وميزان المراجعة، ثم يولّد تقريراً ذكياً يوضّح مستوى التزام المكلّف ويكشف الأخطاء قبل الرفع — حماية من المساءلة القانونية والغرامات."
+              data-en="An intelligent platform automating tax filings. The AI reads invoices, bank statements, and trial balances, then generates a smart compliance report exposing errors before submission — protection from legal liability and accumulated fines.">
+              منصة ذكية لأتمتة الإقرارات الضريبية. يقرأ النظام الفواتير، كشوف الحسابات، وميزان المراجعة، ثم يولّد
+              تقريراً ذكياً يوضّح مستوى التزام المكلّف ويكشف الأخطاء قبل الرفع — حماية من المساءلة القانونية والغرامات.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">AI/OCR</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Tax Automation</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Team Leadership</span>
+            </div>
+            <a href="https://drive.google.com/file/d/1qSjMvY0_QuKF5HmWXRsGP-yimjY7pYfi/view" target="_blank"
+              rel="noopener"
+              class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+              🎬 <span data-ar="عرض المشروع" data-en="View Project">عرض المشروع</span>
+            </a>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4 bg-forest-deep/30">
+          <img src="images/محقق 1.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/محقق 1.jpeg')" alt="Problem" />
+          <img src="images/محقق 2.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/محقق 2.jpeg')" alt="Solution" />
+          <img src="images/محقق 3.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/محقق 3.jpeg')" alt="Value" />
+          <img src="images/محقق 4.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/محقق 4.jpeg')" alt="Pitch" />
+          <img src="images/صورتي في المشاركة بمشروع محقق.jpg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/صورتي في المشاركة بمشروع محقق.jpg')" alt="Presentation" />
+        </div>
+      </div>
+
+      <!-- Project 6: Bayan -->
+      <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-wheat-gold/50 mb-10"
+        data-aos="fade-up">
+        <div class="grid lg:grid-cols-2">
+          <div class="cursor-pointer overflow-hidden bg-white" onclick="openLightbox('images/بيان 1.jpeg')">
+            <img src="images/بيان 1.jpeg" alt="Bayan"
+              class="w-full h-full object-contain hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-8">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-green-500/20 text-green-300">💰 FinTech</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">🌱
+                Sustainability</span>
+            </div>
+            <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="بيان • Bayan" data-en="Bayan">بيان • Bayan</h3>
+            <p class="text-sm text-gray-400 mb-4" data-ar="هاكثون رقيم للمحاسبة • مسابقة ريادة الأعمال"
+              data-en="Raqim Accounting Hackathon">هاكثون رقيم للمحاسبة • مسابقة ريادة الأعمال</p>
+            <p class="text-base leading-relaxed text-gray-200 mb-4"
+              data-ar="تطبيق يساعد أصحاب المنشآت على إدارة الفواتير وربطها مع هيئة الزكاة والضريبة. يدعم إضافة الفواتير وربطها بالرقم الضريبي للطرف الآخر، التحقق من الأرقام الضريبية، الدفع عبر المحفظة الرقمية، ورفع الإقرارات آلياً — يعزّز الشفافية والاستدامة البيئية."
+              data-en="An application helping business owners manage invoices and link them with the Zakat & Tax Authority. Supports invoice linking via tax IDs, payment via digital wallet, and automatic tax filing — enhancing transparency and environmental sustainability.">
+              تطبيق يساعد أصحاب المنشآت على إدارة الفواتير وربطها مع هيئة الزكاة والضريبة. يدعم إضافة الفواتير وربطها
+              بالرقم الضريبي للطرف الآخر، التحقق من الأرقام الضريبية، الدفع عبر المحفظة الرقمية، ورفع الإقرارات آلياً —
+              يعزّز الشفافية والاستدامة البيئية.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Business Model</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Team Leadership</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Wireframing</span>
+            </div>
+            <a href="https://www.linkedin.com/in/ibrahimtahhn2000/overlay/Project/268514553/treasury/?profileId=ACoAAFll538BlH2rnryD1CLtnjt3syev8XA2Lf0"
+              target="_blank" rel="noopener"
+              class="inline-flex items-center gap-2 px-5 py-2 bg-[#0a66c2] text-white rounded-lg font-bold hover:scale-105 transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.852 3.37-1.852 3.601 0 4.267 2.37 4.267 5.455v6.288zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z" />
+              </svg>
+              <span data-ar="عرض المشروع على LinkedIn" data-en="View on LinkedIn">عرض المشروع على LinkedIn</span>
+            </a>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-2 p-4 bg-forest-deep/30">
+          <img src="images/بيان 2.png" class="rounded cursor-pointer hover:scale-105 transition bg-white"
+            onclick="openLightbox('images/بيان 2.png')" alt="Login Screen" />
+          <img src="images/بيان 3.png" class="rounded cursor-pointer hover:scale-105 transition bg-white"
+            onclick="openLightbox('images/بيان 3.png')" alt="Register Screen" />
+          <img src="images/بيان 1.jpeg" class="rounded cursor-pointer hover:scale-105 transition bg-white"
+            onclick="openLightbox('images/بيان 1.jpeg')" alt="Splash" />
+        </div>
+      </div>
+
+      <!-- Project 7: Bridge of Life -->
+      <div class="project-card glass-card rounded-3xl overflow-hidden border-2 mb-10" style="border-color:#6b1f2a"
+        data-aos="fade-up">
+        <div class="grid lg:grid-cols-2">
+          <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('images/جسر الحياة.jpeg')">
+            <img src="images/جسر الحياة.jpeg" alt="Bridge of Life"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-8">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold" style="background:#6b1f2a;color:#fff">🤍 إلهام
+                شخصي</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">🥽
+                Metaverse</span>
+            </div>
+            <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="جسر الحياة • Bridge of Life"
+              data-en="Bridge of Life">جسر الحياة • Bridge of Life</h3>
+            <p class="text-sm text-gray-400 mb-4" data-ar="أكتوبر ٢٠٢٣ – يناير ٢٠٢٤ | هاكثون الابتكار الصحي الرابع"
+              data-en="Oct 2023 – Jan 2024 | 4th Healthcare Innovation Hackathon">أكتوبر ٢٠٢٣ – يناير ٢٠٢٤ | هاكثون
+              الابتكار الصحي الرابع</p>
+            <p class="text-base leading-relaxed text-gray-200 mb-4"
+              data-ar="فكرة مستلهمة من تجربتي الشخصية في التبرع بالكبد. منصة ميتاڤيرس لدعم المتبرعين بالأعضاء عبر حضور الجلسات الطبية والنفسية افتراضياً، مما يقلل أعباء السفر ويعزز تجربة التبرع. تأهلت من بين 1,035 فريقاً."
+              data-en="An idea inspired by my own liver donation experience. A metaverse platform supporting organ donors via virtual attendance of medical/psychological assessment sessions — reducing travel burdens. Qualified among 1,035 teams.">
+              فكرة مستلهمة من تجربتي الشخصية في التبرع بالكبد. منصة ميتاڤيرس لدعم المتبرعين بالأعضاء عبر حضور الجلسات
+              الطبية والنفسية افتراضياً، مما يقلل أعباء السفر ويعزز تجربة التبرع. تأهلت من بين 1,035 فريقاً.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Metaverse</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">VR</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">AI in Healthcare</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Market Research</span>
+            </div>
+            <a href="https://drive.google.com/file/d/1f8DNWD8_q6pbi5TfjGTws0d-zGBn3_dX/view" target="_blank"
+              rel="noopener"
+              class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+              🎬 <span data-ar="عرض المشروع" data-en="View Project">عرض المشروع</span>
+            </a>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-2 p-4 bg-forest-deep/30">
+          <img src="images/جسر الحياة 1.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/جسر الحياة 1.jpeg')" alt="Problem" />
+          <img src="images/جسر الحياة 2.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/جسر الحياة 2.jpeg')" alt="Solution" />
+        </div>
+      </div>
+
+      <!-- Project 8: Baqaya Al-Khair -->
+      <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-forest-mid/50 mb-10"
+        data-aos="fade-up">
+        <div class="grid lg:grid-cols-2">
+          <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('images/بقايا الخير 1.png')">
+            <img src="images/بقايا الخير 1.png" alt="Baqaya Al-Khair"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-8">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-green-500/30 text-green-200">🌍
+                Sustainability</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">♻️
+                Recycling</span>
+            </div>
+            <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="بقايا الخير • Baqaya Al-Khair"
+              data-en="Baqaya Al-Khair">بقايا الخير • Baqaya Al-Khair</h3>
+            <p class="text-sm text-gray-400 mb-4"
+              data-ar="أكتوبر – ديسمبر ٢٠٢٣ | هاكثون الاستدامة البيئية، جامعة الملك فيصل"
+              data-en="Oct – Dec 2023 | Environmental Sustainability Hackathon, KFU">أكتوبر – ديسمبر ٢٠٢٣ | هاكثون
+              الاستدامة البيئية، جامعة الملك فيصل</p>
+            <p class="text-base leading-relaxed text-gray-200 mb-4"
+              data-ar="ماكينة ذكية في الأماكن العامة تجمع وتفرز بقايا الطعام بالذكاء الاصطناعي، ثم تحوّلها إلى سماد عضوي، علف للمواشي، أو وقود صديق للبيئة. تتضمن نظام مكافآت لتحفيز المشاركة المجتمعية."
+              data-en="A smart machine in public areas that collects and sorts food waste with AI, then converts it to organic fertilizer, livestock feed, or eco-fuel. Includes a reward system to encourage community participation.">
+              ماكينة ذكية في الأماكن العامة تجمع وتفرز بقايا الطعام بالذكاء الاصطناعي، ثم تحوّلها إلى سماد عضوي، علف
+              للمواشي، أو وقود صديق للبيئة. تتضمن نظام مكافآت لتحفيز المشاركة المجتمعية.</p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">IoT</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">AI Sorting</span>
+              <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Sustainability</span>
+            </div>
+            <a href="https://www.linkedin.com/in/ibrahimtahhn2000/overlay/Project/269073230/treasury/?profileId=ACoAAFll538BlH2rnryD1CLtnjt3syev8XA2Lf0"
+              target="_blank" rel="noopener"
+              class="inline-flex items-center gap-2 px-5 py-2 bg-[#0a66c2] text-white rounded-lg font-bold hover:scale-105 transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.852 3.37-1.852 3.601 0 4.267 2.37 4.267 5.455v6.288zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z" />
+              </svg>
+              <span data-ar="عرض المشروع على LinkedIn" data-en="View on LinkedIn">عرض المشروع على LinkedIn</span>
+            </a>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-2 p-4 bg-forest-deep/30">
+          <img src="images/بقايا الخير 1.png" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/بقايا الخير 1.png')" alt="Logo" />
+          <img src="images/بقايا الخير 3.jpeg" class="rounded cursor-pointer hover:scale-105 transition"
+            onclick="openLightbox('images/بقايا الخير 3.jpeg')" alt="App Distribution" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Impact Cards -->
+  <section id="impact" class="py-24 bg-forest-deep">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <span class="text-sm font-bold tracking-widest text-wheat-gold uppercase" data-ar="الإنجازات والأثر"
+          data-en="Achievements & Impact">الإنجازات والأثر</span>
+        <h2 class="text-4xl font-bold mt-4 text-gradient-gold" data-ar="إنجازاتي وأثري" data-en="Achievements & Impact">
+          إنجازاتي وأثري</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="glass-card p-6 rounded-2xl border border-wheat-gold/30 hover:border-wheat-gold transition"
+          data-aos="fade-up">
+          <div class="text-5xl mb-3">🏆</div>
+          <h4 class="text-xl font-bold text-wheat-gold mb-2" data-ar="المركز الثالث" data-en="3rd Place">المركز الثالث
+          </h4>
+          <p class="text-sm text-gray-300" data-ar="هاكثون القرآن جدة (72 فريقاً) — 6,000 ريال"
+            data-en="Qur'an Hackathon Jeddah (72 teams) — 6,000 SAR">هاكثون القرآن جدة (72 فريقاً) — 6,000 ريال</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl border border-wheat-gold/30 hover:border-wheat-gold transition"
+          data-aos="fade-up" data-aos-delay="100">
+          <div class="text-5xl mb-3">🏆</div>
+          <h4 class="text-xl font-bold text-wheat-gold mb-2" data-ar="المركز الثالث" data-en="3rd Place">المركز الثالث
+          </h4>
+          <p class="text-sm text-gray-300" data-ar="أفضل مشروع تخرج ذكاء اصطناعي" data-en="Best AI Graduation Project">
+            أفضل مشروع تخرج ذكاء اصطناعي</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl border border-wheat-gold/30 hover:border-wheat-gold transition"
+          data-aos="fade-up" data-aos-delay="200">
+          <div class="text-5xl mb-3">🏅</div>
+          <h4 class="text-xl font-bold text-wheat-gold mb-2" data-ar="المركز الرابع" data-en="4th Place">المركز الرابع
+          </h4>
+          <p class="text-sm text-gray-300" data-ar="هاكثون حلول محاسبة (172 فريقاً)"
+            data-en="Accounting Solutions Hackathon (172 teams)">هاكثون حلول محاسبة (172 فريقاً)</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl border border-wheat-gold/30 hover:border-wheat-gold transition"
+          data-aos="fade-up" data-aos-delay="300">
+          <div class="text-5xl mb-3">🎓</div>
+          <h4 class="text-xl font-bold text-wheat-gold mb-2" data-ar="خريج علوم حاسب"
+            data-en="Computer Science Graduate">خريج علوم حاسب</h4>
+          <p class="text-sm text-gray-300" data-ar="الجامعة الإسلامية بالمدينة المنورة — ٢٠٢٥ • GPA 3.47"
+            data-en="Islamic University of Madinah — 2025 • GPA 3.47">الجامعة الإسلامية بالمدينة المنورة — ٢٠٢٥ • GPA
+            3.47</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl border border-wheat-gold/30 hover:border-wheat-gold transition"
+          data-aos="fade-up" data-aos-delay="400">
+          <div class="text-5xl mb-3">🤖</div>
+          <h4 class="text-xl font-bold text-wheat-gold mb-2" data-ar="+8 مشاريع ذكاء اصطناعي" data-en="8+ AI Projects">
+            +8 مشاريع ذكاء اصطناعي</h4>
+          <p class="text-sm text-gray-300" data-ar="ابتكارات في التعليم والصحة والمحاسبة"
+            data-en="Innovations in education, health, accounting">ابتكارات في التعليم والصحة والمحاسبة</p>
+        </div>
+        <div class="glass-card p-6 rounded-2xl border border-wheat-gold/30 hover:border-wheat-gold transition"
+          data-aos="fade-up" data-aos-delay="500">
+          <div class="text-5xl mb-3">🤍</div>
+          <h4 class="text-xl font-bold text-wheat-gold mb-2" data-ar="واهب للحياة" data-en="Giver of Life">واهب للحياة
+          </h4>
+          <p class="text-sm text-gray-300" data-ar="من بين أقل من 1,500 متبرع كبد حي حول العالم"
+            data-en="Among fewer than 1,500 living liver donors globally">من بين أقل من 1,500 متبرع كبد حي حول العالم
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hackathons Participation Gallery -->
+  <section id="hackathons" class="py-24 bg-charcoal-mid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-4">
+        <span class="text-sm font-bold tracking-widest text-wheat-gold uppercase" data-ar="رحلتي في الهاكثونات"
+          data-en="Hackathons Journey">رحلتي في الهاكثونات</span>
+      </div>
+      <h2 class="text-4xl font-bold mb-16 text-center text-gradient-gold"
+        data-ar="🏆 مشاركاتي في الهاكثونات • Hackathons Participation" data-en="🏆 Hackathons Participation">🏆 مشاركاتي
+        في الهاكثونات • Hackathons Participation</h2>
+
+      <div class="masonry">
+        <div
+          class="masonry-item relative rounded-2xl overflow-hidden cursor-pointer border-[2px] border-wheat-gold/30 hover:border-wheat-gold transition group"
+          onclick="openLightbox('images/مشروع اشارات النور الفوز.jpeg')" data-aos="fade-up">
+          <img src="images/مشروع اشارات النور الفوز.jpeg" loading="lazy"
+            class="w-full h-auto group-hover:scale-105 transition duration-500" alt="Qur'an Hackathon 3rd Place" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 to-transparent p-4 pt-10">
+            <p class="text-wheat-gold text-sm font-bold">🥉 هاكثون القرآن الكريم — جامعة جدة (6,000 ريال)</p>
+          </div>
+        </div>
+        <div
+          class="masonry-item relative rounded-2xl overflow-hidden cursor-pointer border-[2px] border-wheat-gold/30 hover:border-wheat-gold transition group"
+          onclick="openLightbox('images/بوستر اشارات النور.jpeg')" data-aos="fade-up" data-aos-delay="50">
+          <img src="images/بوستر اشارات النور.jpeg" loading="lazy"
+            class="w-full h-auto group-hover:scale-105 transition duration-500" alt="At Posters" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 to-transparent p-4 pt-10">
+            <p class="text-wheat-gold text-sm font-bold">📋 معرض مشاريع التخرج — إشارات النور</p>
+          </div>
+        </div>
+        <div
+          class="masonry-item relative rounded-2xl overflow-hidden cursor-pointer border-[2px] border-wheat-gold/30 hover:border-wheat-gold transition group"
+          onclick="openLightbox('images/صورتي في المشاركة بمشروع محقق.jpg')" data-aos="fade-up" data-aos-delay="100">
+          <img src="images/صورتي في المشاركة بمشروع محقق.jpg" loading="lazy"
+            class="w-full h-auto group-hover:scale-105 transition duration-500" alt="Hackathon Team" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 to-transparent p-4 pt-10">
+            <p class="text-wheat-gold text-sm font-bold">👥 فريق المشاركة في الهاكثون</p>
+          </div>
+        </div>
+        <div
+          class="masonry-item relative rounded-2xl overflow-hidden cursor-pointer border-[2px] border-wheat-gold/30 hover:border-wheat-gold transition group"
+          onclick="openLightbox('images/محقق 4.jpeg')" data-aos="fade-up" data-aos-delay="150">
+          <img src="images/محقق 4.jpeg" loading="lazy"
+            class="w-full h-auto group-hover:scale-105 transition duration-500" alt="SOCPA Pitch" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 to-transparent p-4 pt-10">
+            <p class="text-wheat-gold text-sm font-bold">🎤 عرض مشروع محقق — هاكثون SOCPA</p>
+          </div>
+        </div>
+        <div
+          class="masonry-item relative rounded-2xl overflow-hidden cursor-pointer border-[2px] border-wheat-gold/30 hover:border-wheat-gold transition group"
+          onclick="openLightbox('images/صورتي في المشاركة بمشروع محقق.jpg')" data-aos="fade-up" data-aos-delay="200">
+          <img src="images/صورتي في المشاركة بمشروع محقق.jpg" loading="lazy"
+            class="w-full h-auto group-hover:scale-105 transition duration-500" alt="SOCPA Presentation" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 to-transparent p-4 pt-10">
+            <p class="text-wheat-gold text-sm font-bold">🎯 هاكثون الحلول المحاسبية الثاني — SOCPA</p>
+          </div>
+        </div>
+        <div
+          class="masonry-item relative rounded-2xl overflow-hidden cursor-pointer border-[2px] border-wheat-gold/30 hover:border-wheat-gold transition group"
+          onclick="openLightbox('images/CyberXI Risk Analyzer1.jpeg')" data-aos="fade-up" data-aos-delay="250">
+          <img src="images/هاكثون الامن العذائي.jpeg" loading="lazy"
+            class="w-full h-auto group-hover:scale-105 transition duration-500" alt="KFU Certificate" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 to-transparent p-4 pt-10">
+            <p class="text-wheat-gold text-sm font-bold">📜 هاكاثون الأمن الغذائي — جامعة الملك فيصل</p>
+          </div>
+        </div>
+        <div
+          class="masonry-item relative rounded-2xl overflow-hidden cursor-pointer border-[2px] border-wheat-gold/30 hover:border-wheat-gold transition group"
+          onclick="openLightbox('images/شهادة هاكثون الابتكار الصحي.jpeg')" data-aos="fade-up" data-aos-delay="300">
+          <img src="images/شهادة هاكثون الابتكار الصحي.jpeg" loading="lazy"
+            class="w-full h-auto group-hover:scale-105 transition duration-500" alt="Health Hackathon" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 to-transparent p-4 pt-10">
+            <p class="text-wheat-gold text-sm font-bold">🏥 هاكاثون الابتكار الصحي — الجامعة الإسلامية</p>
+          </div>
+        </div>
+        <div
+          class="masonry-item relative rounded-2xl overflow-hidden cursor-pointer border-[2px] border-wheat-gold/30 hover:border-wheat-gold transition group"
+          onclick="openLightbox('images/شهادة هاكثون التعليم.jpeg')" data-aos="fade-up" data-aos-delay="350">
+          <img src="images/شهادة هاكثون التعليم.jpeg" loading="lazy"
+            class="w-full h-auto group-hover:scale-105 transition duration-500" alt="KDU-THON" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 to-transparent p-4 pt-10">
+            <p class="text-wheat-gold text-sm font-bold">🎓 هاكاثون التعليم تميّز — جامعة الأميرة نورة</p>
+          </div>
+        </div>
+        <div
+          class="masonry-item relative rounded-2xl overflow-hidden cursor-pointer border-[2px] border-wheat-gold/30 hover:border-wheat-gold transition group"
+          onclick="openLightbox('images/CyberXI Risk Analyzer1.jpeg')" data-aos="fade-up" data-aos-delay="400">
+          <img src="images/CyberXI Risk Analyzer1.jpeg" loading="lazy"
+            class="w-full h-auto group-hover:scale-105 transition duration-500" alt="CyFiGuard Cover" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 to-transparent p-4 pt-10">
+            <p class="text-wheat-gold text-sm font-bold">💼 هاكاثون أمد للتقنية المالية 2025 — CyFiGuard</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates" class="py-24 bg-charcoal-mid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-4">
+        <span class="text-sm font-bold tracking-widest text-wheat-gold uppercase" data-ar="المؤهلات والشهادات"
+          data-en="Qualifications">المؤهلات والشهادات</span>
+      </div>
+      <h2 class="text-4xl font-bold mb-16 text-center text-gradient-gold" data-ar="🎓 شهاداتي • My Certificates"
+        data-en="🎓 My Certificates">🎓 شهاداتي • My Certificates</h2>
+
+      <!-- Top Featured: Bachelor's Degree -->
+      <div class="mb-12" data-aos="fade-up">
+        <h3 class="text-2xl font-bold text-center text-wheat-gold mb-6" data-ar="⭐ المؤهل الأكاديمي الرئيسي"
+          data-en="⭐ Primary Academic Qualification">⭐ المؤهل الأكاديمي الرئيسي</h3>
+        <div
+          class="max-w-3xl mx-auto cert-card glass-card rounded-2xl overflow-hidden border-2 border-wheat-gold shadow-[0_0_30px_rgba(185,167,121,0.3)] cursor-pointer"
+          onclick="openLightbox('images/شهادة التخرج من قسم علوم الحاسب في كلية الحاسب ونظم المعلومات بالجامعة الاسلامية بالمدينة المنورة.jpeg')">
+          <img
+            src="images/شهادة التخرج من قسم علوم الحاسب في كلية الحاسب ونظم المعلومات بالجامعة الاسلامية بالمدينة المنورة.jpeg"
+            class="w-full" alt="Bachelor's Computer Science" />
+          <div class="p-6 text-center">
+            <h4 class="text-2xl font-bold text-wheat-gold mb-2" data-ar="بكالوريوس علوم الحاسب"
+              data-en="Bachelor of Computer Science">بكالوريوس علوم الحاسب</h4>
+            <p class="text-gray-300" data-ar="الجامعة الإسلامية بالمدينة المنورة • GPA 3.47/5 • 2025"
+              data-en="Islamic University of Madinah • GPA 3.47/5 • 2025">الجامعة الإسلامية بالمدينة المنورة • GPA
+              3.47/5 • 2025</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Professional Certificates -->
+      <h3 class="text-2xl font-bold text-center text-wheat-gold mb-6" data-ar="📜 الشهادات المهنية"
+        data-en="📜 Professional Certificates">📜 الشهادات المهنية</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة GRC.jpeg')" data-aos="fade-up">
+          <img src="images/شهادة GRC.jpeg" class="w-full h-48 object-cover" alt="GRCP" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold" data-ar="GRCP — محترف حوكمة ومخاطر وامتثال"
+              data-en="GRCP — Governance, Risk & Compliance Professional">GRCP — محترف حوكمة ومخاطر وامتثال</h5>
+            <p class="text-xs text-gray-400 mt-1">OCEG & GRC Certify • 2025</p>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة تحليل البيانات.jpeg')" data-aos="fade-up" data-aos-delay="50">
+          <img src="images/شهادة تحليل البيانات.jpeg" class="w-full h-48 object-cover bg-white"
+            alt="Data Analytics Bootcamp" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">Data Analytics Bootcamp</h5>
+            <p class="text-xs text-gray-400 mt-1">Alexander Freberg</p>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة International Computer Driving Licence - ICDL Base.jpeg')"
+          data-aos="fade-up" data-aos-delay="100">
+          <img src="images/شهادة International Computer Driving Licence - ICDL Base.jpeg"
+            class="w-full h-48 object-cover bg-white" alt="ICDL" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">ICDL Base</h5>
+            <p class="text-xs text-gray-400 mt-1">Edraak • 2025</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tuwaiq Academy Certificates -->
+      <h3 class="text-2xl font-bold text-center text-wheat-gold mb-6" data-ar="🎯 شهادات أكاديمية سطر / طويق"
+        data-en="🎯 Tuwaiq/Satr Academy Certificates">🎯 شهادات أكاديمية سطر / طويق</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة مقدمة في علم البيانات.jpeg')" data-aos="fade-up">
+          <img src="images/شهادة مقدمة في علم البيانات.jpeg" class="w-full h-48 object-cover bg-white"
+            alt="Data Science Intro" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold" data-ar="مقدمة في علم البيانات" data-en="Intro to Data Science">مقدمة
+              في علم البيانات</h5>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/تنزيل.jpeg')" data-aos="fade-up" data-aos-delay="50">
+          <img src="images/تنزيل.jpeg" class="w-full h-48 object-cover bg-white" alt="Python 101" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">Python 101</h5>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة بايثون 102.jpeg')" data-aos="fade-up" data-aos-delay="100">
+          <img src="images/شهادة بايثون 102.jpeg" class="w-full h-48 object-cover bg-white" alt="Python 102" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">Python 102</h5>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة دورة SQL101.jpeg')" data-aos="fade-up" data-aos-delay="150">
+          <img src="images/شهادة دورة SQL101.jpeg" class="w-full h-48 object-cover bg-white" alt="SQL 101" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">SQL 101</h5>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة دورة SQL102.jpeg')" data-aos="fade-up" data-aos-delay="200">
+          <img src="images/شهادة دورة SQL102.jpeg" class="w-full h-48 object-cover bg-white" alt="SQL 102" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">SQL 102</h5>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة SQL103.jpeg')" data-aos="fade-up" data-aos-delay="250">
+          <img src="images/شهادة SQL103.jpeg" class="w-full h-48 object-cover bg-white" alt="SQL 103" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">SQL 103</h5>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة دورة HTML.jpeg')" data-aos="fade-up" data-aos-delay="300">
+          <img src="images/شهادة دورة HTML.jpeg" class="w-full h-48 object-cover bg-white" alt="HTML" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">HTML</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Edraak Tech Certificates -->
+      <h3 class="text-2xl font-bold text-center text-wheat-gold mb-6" data-ar="💻 شهادات إدراك التقنية"
+        data-en="💻 Edraak Tech Certificates">💻 شهادات إدراك التقنية</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/Internet of Things شهادة.jpeg')" data-aos="fade-up">
+          <img src="images/Internet of Things شهادة.jpeg" class="w-full h-48 object-cover bg-white" alt="IoT" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">Internet of Things (IoT)</h5>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/JAVA1شهاددة.jpeg')" data-aos="fade-up" data-aos-delay="50">
+          <img src="images/JAVA1شهاددة.jpeg" class="w-full h-48 object-cover bg-white" alt="Java 1" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">Java Programming 1</h5>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة Java Programming 2.jpeg')" data-aos="fade-up" data-aos-delay="100">
+          <img src="images/شهادة Java Programming 2.jpeg" class="w-full h-48 object-cover bg-white" alt="Java 2" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">Java Programming 2</h5>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة User Experience Design.jpeg')" data-aos="fade-up" data-aos-delay="150">
+          <img src="images/شهادة User Experience Design.jpeg" class="w-full h-48 object-cover bg-white"
+            alt="UX Design" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold">User Experience Design</h5>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recognition Certificates -->
+      <h3 class="text-2xl font-bold text-center text-wheat-gold mb-6" data-ar="🏅 شهادات تقدير ومشاركة"
+        data-en="🏅 Recognition Certificates">🏅 شهادات تقدير ومشاركة</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/هاكثون الامن العذائي.jpeg')" data-aos="fade-up">
+          <img src="images/هاكثون الامن العذائي.jpeg" class="w-full h-48 object-cover" alt="KFU Hackathon" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold" data-ar="هاكاثون الأمن الغذائي" data-en="Food Security Hackathon">
+              هاكاثون الأمن الغذائي</h5>
+            <p class="text-xs text-gray-400 mt-1">جامعة الملك فيصل • 2023</p>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة هاكثون الابتكار الصحي.jpeg')" data-aos="fade-up" data-aos-delay="50">
+          <img src="images/شهادة هاكثون الابتكار الصحي.jpeg" class="w-full h-48 object-cover"
+            alt="Health Hackathon Cert" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold" data-ar="هاكثون الابتكار الصحي"
+              data-en="Healthcare Innovation Hackathon">هاكثون الابتكار الصحي</h5>
+            <p class="text-xs text-gray-400 mt-1">الجامعة الإسلامية • 2024</p>
+          </div>
+        </div>
+        <div
+          class="cert-card glass-card rounded-2xl overflow-hidden border border-wheat-gold/30 hover:border-wheat-gold cursor-pointer"
+          onclick="openLightbox('images/شهادة هاكثون التعليم.jpeg')" data-aos="fade-up" data-aos-delay="100">
+          <img src="images/شهادة هاكثون التعليم.jpeg" class="w-full h-48 object-cover" alt="KDU-THON" />
+          <div class="p-4 text-center">
+            <h5 class="font-bold text-wheat-gold" data-ar="هاكثون التعليم — تميّز"
+              data-en="Education Hackathon — Tamayuz">هاكثون التعليم — تميّز</h5>
+          </div>
+        </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="fixed inset-0 z-[100] bg-black/90 items-center justify-center p-4">
+    <button onclick="closeLightbox()"
+      class="absolute top-8 right-8 text-white hover:text-wheat-gold text-5xl z-10">&times;</button>
+    <img id="lightbox-img" src="" alt="Fullscreen"
+      class="max-w-full max-h-[90vh] rounded shadow-2xl border border-wheat-gold" />
+  </div>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 relative bg-forest-deep">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6 text-center text-gradient-gold" data-ar="تواصل معي • Get In Touch"
+        data-en="Get In Touch">تواصل معي • Get In Touch</h2>
+      <p class="text-center text-lg text-gray-300 mb-16" data-ar="سعيد بالتواصل معك! اختر القناة المناسبة 🤍"
+        data-en="Happy to connect! Choose the channel that suits you 🤍">سعيد بالتواصل معك! اختر القناة المناسبة 🤍</p>
+
+      <div class="grid md:grid-cols-2 gap-8" data-aos="fade-up">
+        <a href="/cdn-cgi/l/email-protection#c6afa4b4a7aeafabe8b2a7aeaea7a886a3bea7abb6aaa3e8a5a9ab"
+          class="glass-card p-8 rounded-2xl border-2 border-wheat-gold/30 hover:border-wheat-gold hover:scale-105 transition-all text-center block">
+          <div class="text-6xl mb-4">📧</div>
+          <h3 class="text-2xl font-bold text-wheat-gold mb-2" data-ar="البريد الإلكتروني" data-en="Email">البريد
+            الإلكتروني</h3>
+          <p class="text-wheat-light text-lg font-mono select-all"><span class="__cf_email__"
+              data-cfemail="e58c8797848d8c88cb91848d8d848ba5809d8488958980cb868a88">[email&#160;protected]</span></p>
+        </a>
+        <a href="https://wa.me/966560491916" target="_blank" rel="noopener"
+          class="glass-card p-8 rounded-2xl border-2 hover:scale-105 transition-all text-center block"
+          style="border-color: rgba(37,211,102,0.5)">
+          <div class="text-6xl mb-4">📱</div>
+          <h3 class="text-2xl font-bold mb-2" style="color:#25D366" data-ar="واتساب" data-en="WhatsApp">واتساب</h3>
+          <p class="text-wheat-light text-lg font-mono select-all" dir="ltr">+966 56 049 1916</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-forest-deep border-t-2 border-wheat-gold py-12">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <img src="images/صورتي في المشاركة بمشروع محقق.jpg" alt="Ibrahim Tahhan Logo" loading="lazy"
+        class="w-20 h-20 rounded-full mx-auto mb-6 border-2 border-wheat-gold shadow-[0_0_30px_rgba(185,167,121,0.4)] object-cover" />
+      <h3 class="text-3xl font-bold text-gradient-gold mb-2" data-ar="إبراهيم طحان" data-en="Ibrahim Tahhan">إبراهيم
+        طحان</h3>
+      <p class="text-wheat-light mb-8 italic" data-ar="تحويل الأنظمة التقليدية إلى أنظمة ذكية"
+        data-en="Transforming traditional systems into intelligent systems">تحويل الأنظمة التقليدية إلى أنظمة ذكية</p>
+
+      <div class="flex justify-center gap-2 items-center mb-4 text-sm text-gray-400 flex-wrap">
+        <span data-ar="صنع بفخر في" data-en="Made with pride in">صنع بفخر في</span>
+        <img src="images/العلم السوري.jpeg" class="w-7 h-5 mx-1 border border-white/20 rounded shadow object-cover"
+          alt="Syria Flag" />
+        <span data-ar="سوريا والمملكة العربية السعودية" data-en="Syria & Saudi Arabia">سوريا والمملكة العربية
+          السعودية</span>
+      </div>
+      <p class="text-gray-500 text-sm">© 2026 Ibrahim Tahhan. Crafted with Syrian pride. 🤍</p>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true, offset: 50 });
+
+    window.addEventListener('scroll', () => {
+      const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      const sp = document.getElementById('scroll-progress');
+      if (sp) sp.style.width = scrolled + '%';
+    });
+
+    function toggleLang() {
+      const html = document.documentElement;
+      const isAr = html.lang === 'ar';
+      html.lang = isAr ? 'en' : 'ar';
+      html.dir = isAr ? 'ltr' : 'rtl';
+      const btn = document.getElementById('lang-btn');
+      if (btn) btn.innerText = isAr ? 'AR' : 'EN';
+      document.querySelectorAll('[data-ar]').forEach((el) => {
+        const text = isAr ? el.getAttribute('data-en') : el.getAttribute('data-ar');
+        if (!text) return;
+        if (el.children.length === 0) {
+          el.innerText = text;
+        } else {
+          const firstTextNode = Array.from(el.childNodes).find(n => n.nodeType === 3 && n.nodeValue.trim());
+          if (firstTextNode) firstTextNode.nodeValue = text;
+        }
+      });
+    }
+
+    function toggleTheme() {
+      document.documentElement.classList.toggle('light');
+      document.documentElement.classList.toggle('dark');
+    }
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    function openLightbox(src) {
+      lightboxImg.src = src;
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = 'auto';
+      setTimeout(() => (lightboxImg.src = ''), 300);
+    }
+    if (lightbox) {
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          if (entry.target.classList.contains('counter') && !entry.target.classList.contains('counted')) {
+            const target = +entry.target.getAttribute('data-target');
+            let count = 0;
+            const increment = target / 100;
+            const updateCount = () => {
+              if (count < target) {
+                count += increment;
+                entry.target.innerText = Math.ceil(count).toLocaleString();
+                setTimeout(updateCount, 20);
+              } else {
+                entry.target.innerText = target.toLocaleString() + (target > 5 ? '+' : '');
+              }
+            };
+            updateCount();
+            entry.target.classList.add('counted');
+          }
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.counter').forEach((el) => observer.observe(el));
+  </script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+    integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg=="
+    data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

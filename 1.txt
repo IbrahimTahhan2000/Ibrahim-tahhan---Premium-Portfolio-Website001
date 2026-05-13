@@ -1,0 +1,302 @@
+<!-- Strategic Projects Portfolio -->
+<section id="projects" class="py-24 bg-charcoal-mid">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-4">
+      <span class="text-sm font-bold tracking-widest text-wheat-gold uppercase" data-ar="محفظة الابتكار" data-en="Innovation Portfolio">محفظة الابتكار</span>
+    </div>
+    <h2 class="text-4xl font-bold mb-16 text-center text-gradient-gold" data-ar="المشاريع الاستراتيجية • Strategic Projects" data-en="Strategic Projects">المشاريع الاستراتيجية • Strategic Projects</h2>
+
+    <!-- Project 1: CyberXI Risk Analyzer (Flagship) -->
+    <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-wheat-gold mb-10 shadow-[0_0_40px_rgba(185,167,121,0.15)]" data-aos="fade-up">
+      <div class="grid lg:grid-cols-2">
+        <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('https://www.genspark.ai/api/files/s/i2sNhyxJ')">
+          <img src="https://www.genspark.ai/api/files/s/i2sNhyxJ" alt="CyberXI Risk Analyzer" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-8">
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full text-xs font-bold" style="background:#b9a779;color:#002623">⭐ المشروع الرائد</span>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">🏢 مؤسسي</span>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-red-500/20 text-red-300">🔴 أمن سيبراني</span>
+          </div>
+          <h3 class="text-3xl font-bold text-wheat-gold mb-2">CyberXI Risk Analyzer</h3>
+          <p class="text-sm text-gray-400 mb-4" data-ar="يونيو ٢٠٢٥ – سبتمبر ٢٠٢٥" data-en="June 2025 – Sept 2025">يونيو ٢٠٢٥ – سبتمبر ٢٠٢٥</p>
+          <p class="text-base leading-relaxed text-gray-200 mb-4" data-ar="تطبيق ويب ذكي يدعم المؤسسات المالية في تحليل وإدارة المخاطر السيبرانية بالذكاء الاصطناعي. يعتمد على نموذج محلي (Gemma via Ollama) لضمان الأمان، ويستخرج سيناريوهات الخطر من النصوص غير المهيكلة، ثم يصنّفها وفق ISO 31000." data-en="An intelligent web application supporting financial institutions in cybersecurity risk analysis using AI. Built on a local Gemma/Ollama model for security, extracts risk scenarios from unstructured text, and classifies per ISO 31000.">تطبيق ويب ذكي يدعم المؤسسات المالية في تحليل وإدارة المخاطر السيبرانية بالذكاء الاصطناعي. يعتمد على نموذج محلي (Gemma via Ollama) لضمان الأمان، ويستخرج سيناريوهات الخطر من النصوص غير المهيكلة، ثم يصنّفها وفق ISO 31000.</p>
+          <ul class="text-sm text-gray-300 space-y-1 mb-6">
+            <li>🧠 <span data-ar="خبير AI مدمج لتحليل عميق للمخاطر" data-en="Embedded AI expert for deep risk analysis">خبير AI مدمج لتحليل عميق للمخاطر</span></li>
+            <li>📁 <span data-ar="دعم OCR متعدد الطبقات (PDF/جداول)" data-en="Multi-layer OCR support (PDF/tables)">دعم OCR متعدد الطبقات (PDF/جداول)</span></li>
+            <li>📊 <span data-ar="لوحات تحكم تفاعلية وتقارير PDF/CSV" data-en="Interactive dashboards & PDF/CSV reports">لوحات تحكم تفاعلية وتقارير PDF/CSV</span></li>
+            <li>💬 <span data-ar="نظام محادثة ديناميكي لتوليد سيناريوهات" data-en="Dynamic chat system for scenario generation">نظام محادثة ديناميكي لتوليد سيناريوهات</span></li>
+          </ul>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Python</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Ollama/Gemma</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">ISO 31000</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">OCR</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">HTML5/CSS</span>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://www.linkedin.com/in/ibrahimtahhn2000/overlay/Project/271271266/treasury/?profileId=ACoAAFll538BlH2rnryD1CLtnjt3syev8XA2Lf0" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 bg-[#0a66c2] text-white rounded-lg font-bold hover:scale-105 transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.852 3.37-1.852 3.601 0 4.267 2.37 4.267 5.455v6.288zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              <span data-ar="عرض المشروع على LinkedIn" data-en="View on LinkedIn">عرض المشروع على LinkedIn</span>
+            </a>
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7353376452169408513/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+              <span data-ar="منشور المشروع" data-en="Project Post">منشور المشروع</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- CyberXI Gallery -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4 bg-forest-deep/30">
+        <img src="https://www.genspark.ai/api/files/s/jQXR5cMb" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/jQXR5cMb')" alt="Problem" />
+        <img src="https://www.genspark.ai/api/files/s/WXZcWYtq" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/WXZcWYtq')" alt="Solution" />
+        <img src="https://www.genspark.ai/api/files/s/oxlslhBf" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/oxlslhBf')" alt="Analysis" />
+        <img src="https://www.genspark.ai/api/files/s/W3uOGKtG" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/W3uOGKtG')" alt="Prototype" />
+        <img src="https://www.genspark.ai/api/files/s/zu5Ulnxm" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/zu5Ulnxm')" alt="Tech" />
+        <img src="https://www.genspark.ai/api/files/s/xQHeRExO" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/xQHeRExO')" alt="Business Model" />
+        <img src="https://www.genspark.ai/api/files/s/sFRmF6uz" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/sFRmF6uz')" alt="Stats" />
+      </div>
+    </div>
+
+    <!-- Project 2: Isharat Al-Nour -->
+    <div class="project-card glass-card rounded-3xl overflow-hidden border-2 mb-10" style="border-color:#cd7f32" data-aos="fade-up">
+      <div class="grid lg:grid-cols-2">
+        <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('https://www.genspark.ai/api/files/s/r3uNocX4')">
+          <img src="https://www.genspark.ai/api/files/s/r3uNocX4" alt="Isharat Al-Nour" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-8">
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full text-xs font-bold" style="background:#cd7f32;color:#fff">🥉 المركز الثالث — هاكثون القرآن جدة</span>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">EdTech</span>
+          </div>
+          <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="إشارات النور" data-en="Isharat Al-Nour">إشارات النور</h3>
+          <p class="text-sm text-gray-400 mb-4" data-ar="نوفمبر ٢٠٢٤ – مايو ٢٠٢٥" data-en="Nov 2024 – May 2025">نوفمبر ٢٠٢٤ – مايو ٢٠٢٥</p>
+          <p class="text-base leading-relaxed text-gray-200 mb-4" data-ar="منصة «أكاديمية القرآن للصم» لتمكين فئة الصم من تعلّم القرآن الكريم تفاعلياً. تعتمد على رؤية حاسوبية للتعرّف على إشارات لغة الإشارة العربية وتحويلها لأحرف وكلمات مطابقة للآيات، مع تغذية راجعة فورية." data-en="The 'Qur'an Academy for the Deaf' platform — empowering the deaf community to interactively learn the Qur'an. Uses computer vision to recognize Arabic Sign Language and convert it to letters/words matching verses, with real-time feedback.">منصة «أكاديمية القرآن للصم» لتمكين فئة الصم من تعلّم القرآن الكريم تفاعلياً. تعتمد على رؤية حاسوبية للتعرّف على إشارات لغة الإشارة العربية وتحويلها لأحرف وكلمات مطابقة للآيات، مع تغذية راجعة فورية.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">YOLO</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">OpenCV</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">MobileNet</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Django</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">MySQL</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Computer Vision</span>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://www.linkedin.com/in/ibrahimtahhn2000/overlay/Project/1186762002/treasury/?profileId=ACoAAFll538BlH2rnryD1CLtnjt3syev8XA2Lf0" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 bg-[#0a66c2] text-white rounded-lg font-bold hover:scale-105 transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.852 3.37-1.852 3.601 0 4.267 2.37 4.267 5.455v6.288zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              <span data-ar="عرض المشروع على LinkedIn" data-en="View on LinkedIn">عرض المشروع على LinkedIn</span>
+            </a>
+            <a href="https://drive.google.com/file/d/1sI24zzLGC5yKh2idabxQQPu4XiRHWtSw/view" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+              🎬 <span data-ar="فيديو المشروع" data-en="Project Video">فيديو المشروع</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4 bg-forest-deep/30">
+        <img src="https://www.genspark.ai/api/files/s/6FBqsVx8" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/6FBqsVx8')" alt="Goals" />
+        <img src="https://www.genspark.ai/api/files/s/696c0uPm" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/696c0uPm')" alt="Tech" />
+        <img src="https://www.genspark.ai/api/files/s/VH1B1X3U" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/VH1B1X3U')" alt="Results" />
+        <img src="https://www.genspark.ai/api/files/s/jqfac095" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/jqfac095')" alt="Team" />
+      </div>
+    </div>
+
+    <!-- Project 3: Kaleem Platform -->
+    <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-forest-mid mb-10" data-aos="fade-up">
+      <div class="grid lg:grid-cols-2">
+        <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('https://www.genspark.ai/api/files/s/8oVwYMtv')">
+          <img src="https://www.genspark.ai/api/files/s/8oVwYMtv" alt="Kaleem Platform" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-8">
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">🏥 صحة</span>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">♿ Accessibility</span>
+          </div>
+          <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="منصة كليم • Kaleem Platform" data-en="Kaleem Platform">منصة كليم • Kaleem Platform</h3>
+          <p class="text-sm text-gray-400 mb-4" data-ar="نوفمبر ٢٠٢٤ – يناير ٢٠٢٥ | هاكثون الابتكار الصحي الخامس" data-en="Nov 2024 – Jan 2025 | 5th Healthcare Innovation Hackathon">نوفمبر ٢٠٢٤ – يناير ٢٠٢٥ | هاكثون الابتكار الصحي الخامس</p>
+          <p class="text-base leading-relaxed text-gray-200 mb-4" data-ar="مساعد افتراضي بالذكاء الاصطناعي يدعم فئة الصم والبكم للتواصل مع الطاقم الطبي في حالات الطوارئ — تواصل فوري، تشخيص أسرع، وخصوصية عالية." data-en="A virtual AI assistant supporting the deaf-mute community in communicating with medical staff in emergencies — instant communication, faster diagnosis, and high privacy.">مساعد افتراضي بالذكاء الاصطناعي يدعم فئة الصم والبكم للتواصل مع الطاقم الطبي في حالات الطوارئ — تواصل فوري، تشخيص أسرع، وخصوصية عالية.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">UI/UX Design</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Figma</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Adobe XD</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Python</span>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://drive.google.com/file/d/1mbh10uE0EFeAodhyDZqUvcXFID3FtuMa/view" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+              🎬 <span data-ar="فيديو المشروع 1" data-en="Project Video 1">فيديو المشروع 1</span>
+            </a>
+            <a href="https://drive.google.com/file/d/1X8s4Gkr0C-aIC8mf-U-yjzDCeG9KN0xK/view" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+              🎬 <span data-ar="فيديو المشروع 2" data-en="Project Video 2">فيديو المشروع 2</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4 bg-forest-deep/30">
+        <img src="https://www.genspark.ai/api/files/s/IVfcpiQy" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/IVfcpiQy')" alt="Problem" />
+        <img src="https://www.genspark.ai/api/files/s/BwNrqEFA" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/BwNrqEFA')" alt="Solution" />
+        <img src="https://www.genspark.ai/api/files/s/NlCDtj5i" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/NlCDtj5i')" alt="Business Model" />
+        <img src="https://www.genspark.ai/api/files/s/HFztX6vo" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/HFztX6vo')" alt="Prototype 1" />
+        <img src="https://www.genspark.ai/api/files/s/22y9XOtZ" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/22y9XOtZ')" alt="Prototype 2" />
+      </div>
+    </div>
+
+    <!-- Project 4: Ma'idat Al-Sho'oub -->
+    <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-wheat-gold/50 mb-10" data-aos="fade-up">
+      <div class="grid lg:grid-cols-2">
+        <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('https://www.genspark.ai/api/files/s/uNz3Cqxu')">
+          <img src="https://www.genspark.ai/api/files/s/uNz3Cqxu" alt="Maidat Al-Shooub" class="w-full h-full object-contain bg-white hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-8">
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-purple-500/20 text-purple-300">🍽️ Food Tech</span>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">AI Chatbot</span>
+          </div>
+          <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="مائدة الشعوب • Ma'idat Al-Sho'oub" data-en="Ma'idat Al-Sho'oub">مائدة الشعوب • Ma'idat Al-Sho'oub</h3>
+          <p class="text-sm text-gray-400 mb-4" data-ar="أغسطس ٢٠٢٤ – ديسمبر ٢٠٢٤" data-en="Aug 2024 – Dec 2024">أغسطس ٢٠٢٤ – ديسمبر ٢٠٢٤</p>
+          <p class="text-base leading-relaxed text-gray-200 mb-4" data-ar="أول مطعم سحابي في السعودية يضم جميع المطابخ العالمية، مع دمج Chatbot AI لتعليم الطبخ وحساب الكميات. تجربة تعليمية تفاعلية للطلاب الدوليين والسياح." data-en="The first cloud restaurant in Saudi Arabia featuring all global cuisines, with embedded AI Chatbot for cooking tutorials and quantity calculation. Interactive learning experience for international students and tourists.">أول مطعم سحابي في السعودية يضم جميع المطابخ العالمية، مع دمج Chatbot AI لتعليم الطبخ وحساب الكميات. تجربة تعليمية تفاعلية للطلاب الدوليين والسياح.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Flutter</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Firebase</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Django</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Chatbot AI</span>
+          </div>
+          <a href="https://www.linkedin.com/in/ibrahimtahhn2000/overlay/Project/120053295/treasury/?profileId=ACoAAFll538BlH2rnryD1CLtnjt3syev8XA2Lf0" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 bg-[#0a66c2] text-white rounded-lg font-bold hover:scale-105 transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.852 3.37-1.852 3.601 0 4.267 2.37 4.267 5.455v6.288zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z"/></svg>
+            <span data-ar="عرض المشروع على LinkedIn" data-en="View on LinkedIn">عرض المشروع على LinkedIn</span>
+          </a>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4 bg-forest-deep/30">
+        <img src="https://www.genspark.ai/api/files/s/hyrQrolY" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/hyrQrolY')" alt="Problem & Solution" />
+        <img src="https://www.genspark.ai/api/files/s/XTMKSrN6" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/XTMKSrN6')" alt="Target Audience" />
+        <img src="https://www.genspark.ai/api/files/s/CmX31HiB" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/CmX31HiB')" alt="Business Model" />
+        <img src="https://www.genspark.ai/api/files/s/3JPVfsr9" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/3JPVfsr9')" alt="Screens" />
+      </div>
+    </div>
+
+    <!-- Project 5: Muhaqiq -->
+    <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-wheat-gold/50 mb-10" data-aos="fade-up">
+      <div class="grid lg:grid-cols-2">
+        <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('https://www.genspark.ai/api/files/s/RE1in5jF')">
+          <img src="https://www.genspark.ai/api/files/s/RE1in5jF" alt="Muhaqiq" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-8">
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full text-xs font-bold" style="background:#cd7f32;color:#fff">🏅 المركز الرابع — 172 فريقاً</span>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-green-500/20 text-green-300">💰 FinTech</span>
+          </div>
+          <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="محقق • Muhaqiq" data-en="Muhaqiq">محقق • Muhaqiq</h3>
+          <p class="text-sm text-gray-400 mb-4" data-ar="يونيو ٢٠٢٤ – أكتوبر ٢٠٢٤ | هاكثون الحلول المحاسبية الثاني" data-en="June – Oct 2024 | 2nd Accounting Solutions Hackathon">يونيو ٢٠٢٤ – أكتوبر ٢٠٢٤ | هاكثون الحلول المحاسبية الثاني</p>
+          <p class="text-base leading-relaxed text-gray-200 mb-4" data-ar="منصة ذكية لأتمتة الإقرارات الضريبية. يقرأ النظام الفواتير، كشوف الحسابات، وميزان المراجعة، ثم يولّد تقريراً ذكياً يوضّح مستوى التزام المكلّف ويكشف الأخطاء قبل الرفع — حماية من المساءلة القانونية والغرامات." data-en="An intelligent platform automating tax filings. The AI reads invoices, bank statements, and trial balances, then generates a smart compliance report exposing errors before submission — protection from legal liability and accumulated fines.">منصة ذكية لأتمتة الإقرارات الضريبية. يقرأ النظام الفواتير، كشوف الحسابات، وميزان المراجعة، ثم يولّد تقريراً ذكياً يوضّح مستوى التزام المكلّف ويكشف الأخطاء قبل الرفع — حماية من المساءلة القانونية والغرامات.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">AI/OCR</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Tax Automation</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Team Leadership</span>
+          </div>
+          <a href="https://drive.google.com/file/d/1qSjMvY0_QuKF5HmWXRsGP-yimjY7pYfi/view" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+            🎬 <span data-ar="عرض المشروع" data-en="View Project">عرض المشروع</span>
+          </a>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 p-4 bg-forest-deep/30">
+        <img src="https://www.genspark.ai/api/files/s/4Zh31mco" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/4Zh31mco')" alt="Problem" />
+        <img src="https://www.genspark.ai/api/files/s/a4ImDp38" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/a4ImDp38')" alt="Solution" />
+        <img src="https://www.genspark.ai/api/files/s/9bCTumeU" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/9bCTumeU')" alt="Value" />
+        <img src="https://www.genspark.ai/api/files/s/a5mqgwG1" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/a5mqgwG1')" alt="Pitch" />
+        <img src="https://www.genspark.ai/api/files/s/1mq1xGkT" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/1mq1xGkT')" alt="Presentation" />
+      </div>
+    </div>
+
+    <!-- Project 6: Bayan -->
+    <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-wheat-gold/50 mb-10" data-aos="fade-up">
+      <div class="grid lg:grid-cols-2">
+        <div class="cursor-pointer overflow-hidden bg-white" onclick="openLightbox('https://www.genspark.ai/api/files/s/5lepeu6o')">
+          <img src="https://www.genspark.ai/api/files/s/5lepeu6o" alt="Bayan" class="w-full h-full object-contain hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-8">
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-green-500/20 text-green-300">💰 FinTech</span>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">🌱 Sustainability</span>
+          </div>
+          <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="بيان • Bayan" data-en="Bayan">بيان • Bayan</h3>
+          <p class="text-sm text-gray-400 mb-4" data-ar="هاكثون رقيم للمحاسبة • مسابقة ريادة الأعمال" data-en="Raqim Accounting Hackathon">هاكثون رقيم للمحاسبة • مسابقة ريادة الأعمال</p>
+          <p class="text-base leading-relaxed text-gray-200 mb-4" data-ar="تطبيق يساعد أصحاب المنشآت على إدارة الفواتير وربطها مع هيئة الزكاة والضريبة. يدعم إضافة الفواتير وربطها بالرقم الضريبي للطرف الآخر، التحقق من الأرقام الضريبية، الدفع عبر المحفظة الرقمية، ورفع الإقرارات آلياً — يعزّز الشفافية والاستدامة البيئية." data-en="An application helping business owners manage invoices and link them with the Zakat & Tax Authority. Supports invoice linking via tax IDs, payment via digital wallet, and automatic tax filing — enhancing transparency and environmental sustainability.">تطبيق يساعد أصحاب المنشآت على إدارة الفواتير وربطها مع هيئة الزكاة والضريبة. يدعم إضافة الفواتير وربطها بالرقم الضريبي للطرف الآخر، التحقق من الأرقام الضريبية، الدفع عبر المحفظة الرقمية، ورفع الإقرارات آلياً — يعزّز الشفافية والاستدامة البيئية.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Business Model</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Team Leadership</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Wireframing</span>
+          </div>
+          <a href="https://www.linkedin.com/in/ibrahimtahhn2000/overlay/Project/268514553/treasury/?profileId=ACoAAFll538BlH2rnryD1CLtnjt3syev8XA2Lf0" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 bg-[#0a66c2] text-white rounded-lg font-bold hover:scale-105 transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.852 3.37-1.852 3.601 0 4.267 2.37 4.267 5.455v6.288zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z"/></svg>
+            <span data-ar="عرض المشروع على LinkedIn" data-en="View on LinkedIn">عرض المشروع على LinkedIn</span>
+          </a>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-2 p-4 bg-forest-deep/30">
+        <img src="https://www.genspark.ai/api/files/s/ieefoNYQ" class="rounded cursor-pointer hover:scale-105 transition bg-white" onclick="openLightbox('https://www.genspark.ai/api/files/s/ieefoNYQ')" alt="Login Screen" />
+        <img src="https://www.genspark.ai/api/files/s/fxJYZWQx" class="rounded cursor-pointer hover:scale-105 transition bg-white" onclick="openLightbox('https://www.genspark.ai/api/files/s/fxJYZWQx')" alt="Register Screen" />
+        <img src="https://www.genspark.ai/api/files/s/5lepeu6o" class="rounded cursor-pointer hover:scale-105 transition bg-white" onclick="openLightbox('https://www.genspark.ai/api/files/s/5lepeu6o')" alt="Splash" />
+      </div>
+    </div>
+
+    <!-- Project 7: Bridge of Life -->
+    <div class="project-card glass-card rounded-3xl overflow-hidden border-2 mb-10" style="border-color:#6b1f2a" data-aos="fade-up">
+      <div class="grid lg:grid-cols-2">
+        <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('https://www.genspark.ai/api/files/s/rGzehrvf')">
+          <img src="https://www.genspark.ai/api/files/s/rGzehrvf" alt="Bridge of Life" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-8">
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full text-xs font-bold" style="background:#6b1f2a;color:#fff">🤍 إلهام شخصي</span>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">🥽 Metaverse</span>
+          </div>
+          <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="جسر الحياة • Bridge of Life" data-en="Bridge of Life">جسر الحياة • Bridge of Life</h3>
+          <p class="text-sm text-gray-400 mb-4" data-ar="أكتوبر ٢٠٢٣ – يناير ٢٠٢٤ | هاكثون الابتكار الصحي الرابع" data-en="Oct 2023 – Jan 2024 | 4th Healthcare Innovation Hackathon">أكتوبر ٢٠٢٣ – يناير ٢٠٢٤ | هاكثون الابتكار الصحي الرابع</p>
+          <p class="text-base leading-relaxed text-gray-200 mb-4" data-ar="فكرة مستلهمة من تجربتي الشخصية في التبرع بالكبد. منصة ميتاڤيرس لدعم المتبرعين بالأعضاء عبر حضور الجلسات الطبية والنفسية افتراضياً، مما يقلل أعباء السفر ويعزز تجربة التبرع. تأهلت من بين 1,035 فريقاً." data-en="An idea inspired by my own liver donation experience. A metaverse platform supporting organ donors via virtual attendance of medical/psychological assessment sessions — reducing travel burdens. Qualified among 1,035 teams.">فكرة مستلهمة من تجربتي الشخصية في التبرع بالكبد. منصة ميتاڤيرس لدعم المتبرعين بالأعضاء عبر حضور الجلسات الطبية والنفسية افتراضياً، مما يقلل أعباء السفر ويعزز تجربة التبرع. تأهلت من بين 1,035 فريقاً.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Metaverse</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">VR</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">AI in Healthcare</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Market Research</span>
+          </div>
+          <a href="https://drive.google.com/file/d/1f8DNWD8_q6pbi5TfjGTws0d-zGBn3_dX/view" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 border border-wheat-gold text-wheat-gold rounded-lg font-bold hover:bg-wheat-gold hover:text-charcoal transition">
+            🎬 <span data-ar="عرض المشروع" data-en="View Project">عرض المشروع</span>
+          </a>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-2 p-4 bg-forest-deep/30">
+        <img src="https://www.genspark.ai/api/files/s/BwNrqEFA" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/BwNrqEFA')" alt="Problem" />
+        <img src="https://www.genspark.ai/api/files/s/rGzehrvf" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/rGzehrvf')" alt="Solution" />
+      </div>
+    </div>
+
+    <!-- Project 8: Baqaya Al-Khair -->
+    <div class="project-card glass-card rounded-3xl overflow-hidden border-2 border-forest-mid/50 mb-10" data-aos="fade-up">
+      <div class="grid lg:grid-cols-2">
+        <div class="cursor-pointer overflow-hidden bg-forest-deep" onclick="openLightbox('https://www.genspark.ai/api/files/s/9t1OEFQX')">
+          <img src="https://www.genspark.ai/api/files/s/9t1OEFQX" alt="Baqaya Al-Khair" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-8">
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-green-500/30 text-green-200">🌍 Sustainability</span>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-mid/30 text-wheat-light">♻️ Recycling</span>
+          </div>
+          <h3 class="text-3xl font-bold text-wheat-gold mb-2" data-ar="بقايا الخير • Baqaya Al-Khair" data-en="Baqaya Al-Khair">بقايا الخير • Baqaya Al-Khair</h3>
+          <p class="text-sm text-gray-400 mb-4" data-ar="أكتوبر – ديسمبر ٢٠٢٣ | هاكثون الاستدامة البيئية، جامعة الملك فيصل" data-en="Oct – Dec 2023 | Environmental Sustainability Hackathon, KFU">أكتوبر – ديسمبر ٢٠٢٣ | هاكثون الاستدامة البيئية، جامعة الملك فيصل</p>
+          <p class="text-base leading-relaxed text-gray-200 mb-4" data-ar="ماكينة ذكية في الأماكن العامة تجمع وتفرز بقايا الطعام بالذكاء الاصطناعي، ثم تحوّلها إلى سماد عضوي، علف للمواشي، أو وقود صديق للبيئة. تتضمن نظام مكافآت لتحفيز المشاركة المجتمعية." data-en="A smart machine in public areas that collects and sorts food waste with AI, then converts it to organic fertilizer, livestock feed, or eco-fuel. Includes a reward system to encourage community participation.">ماكينة ذكية في الأماكن العامة تجمع وتفرز بقايا الطعام بالذكاء الاصطناعي، ثم تحوّلها إلى سماد عضوي، علف للمواشي، أو وقود صديق للبيئة. تتضمن نظام مكافآت لتحفيز المشاركة المجتمعية.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">IoT</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">AI Sorting</span>
+            <span class="px-2 py-1 bg-forest-primary/50 text-wheat-gold rounded text-xs">Sustainability</span>
+          </div>
+          <a href="https://www.linkedin.com/in/ibrahimtahhn2000/overlay/Project/269073230/treasury/?profileId=ACoAAFll538BlH2rnryD1CLtnjt3syev8XA2Lf0" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2 bg-[#0a66c2] text-white rounded-lg font-bold hover:scale-105 transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.852 3.37-1.852 3.601 0 4.267 2.37 4.267 5.455v6.288zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452z"/></svg>
+            <span data-ar="عرض المشروع على LinkedIn" data-en="View on LinkedIn">عرض المشروع على LinkedIn</span>
+          </a>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-2 p-4 bg-forest-deep/30">
+        <img src="https://www.genspark.ai/api/files/s/9t1OEFQX" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/9t1OEFQX')" alt="Logo" />
+        <img src="https://www.genspark.ai/api/files/s/yHf7l8vY" class="rounded cursor-pointer hover:scale-105 transition" onclick="openLightbox('https://www.genspark.ai/api/files/s/yHf7l8vY')" alt="App Distribution" />
+      </div>
+    </div>
+  </div>
+</section>
+
